@@ -1,0 +1,3228 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0a0a0a">
+    <title>Jacob Hetzner — Schauspieler · Sänger · Komponist · Autor</title>
+    <meta name="description" content="Jacob Hetzner — Schauspieler &amp; Sänger, Komponist &amp; Autor. Leicht, absurd, hart und echt. Gerne alles an einem Abend.">
+    <link rel="canonical" href="https://jacobhetzner.de/">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='6' fill='%236b1c23'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='Georgia,serif' font-size='30' font-weight='400' letter-spacing='1' fill='%23f5f5f0'%3EJH%3C/text%3E%3C/svg%3E">
+    <link rel="apple-touch-icon" href="favicon.jpg">
+
+    <!-- Open Graph / Social Sharing -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="de_DE">
+    <meta property="og:url" content="https://jacobhetzner.de/">
+    <meta property="og:title" content="Jacob Hetzner — Schauspieler · Sänger · Komponist · Autor">
+    <meta property="og:description" content="Schauspieler &amp; Sänger · Komponist &amp; Autor — Leicht, absurd, hart und echt. Gerne alles an einem Abend.">
+    <meta property="og:image" content="https://jacobhetzner.de/portrait.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <!-- Strukturierte Daten (Schema.org) für Google -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Jacob Hetzner",
+      "url": "https://jacobhetzner.de/",
+      "image": "https://jacobhetzner.de/portrait.jpg",
+      "jobTitle": ["Schauspieler", "Sänger", "Komponist", "Autor"],
+      "description": "Schauspieler & Sänger, Komponist & Autor. B.A. Musical, M.A. Schauspiel, Bayerische Theaterakademie August Everding.",
+      "alumniOf": {
+        "@type": "CollegeOrUniversity",
+        "name": "Bayerische Theaterakademie August Everding"
+      },
+      "homeLocation": {
+        "@type": "Place",
+        "name": "Berlin, Deutschland"
+      },
+      "sameAs": [
+        "https://www.etalenta.eu/members/profile/jacobd-hetzner",
+        "https://www.instagram.com/jacobhetzner/",
+        "https://www.youtube.com/@jacobhetzner",
+        "https://open.spotify.com/intl-de/artist/5lTLjh8caLMWQN9GZvQG9k",
+        "https://soundcloud.com/jacob-hetzner"
+      ]
+    }
+    </script>
+
+    <!-- Lokale Schriften (DSGVO-konform) -->
+    <link rel="stylesheet" href="fonts.css">
+
+    <style>
+        /* ═══════════════════════════════════════
+           DESIGN TOKENS — Schwarz · Elfenbein · Ochsenblut
+           ═══════════════════════════════════════ */
+        :root {
+            --black: #0a0a0a;
+            --black-soft: #121212;
+            --gray-900: #181818;
+            --gray-800: #262626;
+            --gray-700: #404040;
+            --gray-500: #a09d96;
+            --gray-400: #c2bfb8;
+            --gray-300: #dcd9d2;
+            --text-body: #ece9e2;
+            --white: #f5f5f0;
+
+            /* Signature-Rot: Ochsenblut */
+            --oxblood: #6b1c23;
+            --oxblood-light: #8f2832;
+            --oxblood-accent: #cf4452;
+            --oxblood-dark: #4a1018;
+            --oxblood-glow: rgba(107, 28, 35, 0.32);
+
+            --hairline: rgba(245, 245, 240, 0.11);
+            --hairline-strong: rgba(245, 245, 240, 0.2);
+
+            /* Typografie */
+            --font-display: 'Cormorant Garamond', 'Georgia', serif;
+            --font-heading: 'Cinzel', 'Georgia', serif;
+            --font-body: 'Raleway', -apple-system, BlinkMacSystemFont, sans-serif;
+
+            /* Spacing */
+            --section-padding: clamp(4.5rem, 10vh, 8rem);
+            --container-max: 1180px;
+            --container-narrow: 760px;
+            --nav-height: 72px;
+        }
+
+        /* ═══════════════════════════════════════
+           RESET & BASE
+           ═══════════════════════════════════════ */
+        *, *::before, *::after {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        [hidden] {
+            display: none !important;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            font-size: 16px;
+            scroll-padding-top: var(--nav-height);
+            -webkit-text-size-adjust: 100%;
+        }
+
+        body {
+            font-family: var(--font-body);
+            background: var(--black);
+            color: var(--text-body);
+            line-height: 1.75;
+            font-weight: 400;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        .skip-link {
+            position: fixed;
+            top: -100%;
+            left: 1rem;
+            z-index: 9999;
+            background: var(--oxblood);
+            color: var(--white);
+            padding: 0.75rem 1.25rem;
+            font-size: 0.78rem;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            transition: top 0.2s ease;
+        }
+        .skip-link:focus {
+            top: 1rem;
+        }
+
+        /* Fixierter Ochsenblut-Glow */
+        .glow-bg {
+            position: fixed;
+            inset: 0;
+            z-index: 0;
+            pointer-events: none;
+            background:
+                radial-gradient(ellipse at 32% 42%, rgba(107, 28, 35, 0.36) 0%, transparent 55%),
+                radial-gradient(ellipse at 68% 72%, rgba(74, 16, 24, 0.24) 0%, transparent 46%),
+                var(--black);
+        }
+
+        img {
+            max-width: 100%;
+            display: block;
+        }
+
+        a {
+            color: var(--text-body);
+            text-decoration: none;
+            transition: color 0.3s ease, border-color 0.3s ease, background-color 0.3s ease;
+        }
+
+        a:hover,
+        a:focus-visible {
+            color: var(--white);
+        }
+
+        :focus-visible {
+            outline: 2px solid var(--oxblood-accent);
+            outline-offset: 3px;
+            border-radius: 2px;
+        }
+
+        ::selection {
+            background: var(--oxblood);
+            color: var(--white);
+        }
+
+        section[id] {
+            scroll-margin-top: var(--nav-height);
+        }
+
+        /* ═══════════════════════════════════════
+           NAVIGATION
+           ═══════════════════════════════════════ */
+        .nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 100;
+            padding: 1.4rem 2.25rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: background-color 0.35s ease, padding 0.35s ease, border-color 0.35s ease;
+            border-bottom: 1px solid transparent;
+        }
+
+        .nav.scrolled {
+            background: rgba(10, 10, 10, 0.94);
+            backdrop-filter: blur(18px);
+            -webkit-backdrop-filter: blur(18px);
+            padding: 0.95rem 2.25rem;
+            border-bottom-color: var(--hairline);
+        }
+
+        .nav__logo {
+            font-family: var(--font-heading);
+            font-size: 1.2rem;
+            font-weight: 500;
+            color: var(--white);
+            letter-spacing: 0.08em;
+        }
+
+        .nav__links {
+            display: flex;
+            align-items: center;
+            gap: 2.2rem;
+            list-style: none;
+        }
+
+        .nav__links a {
+            font-size: 0.74rem;
+            font-weight: 400;
+            letter-spacing: 0.16em;
+            text-transform: uppercase;
+            color: var(--gray-300);
+            position: relative;
+            padding: 0.25rem 0;
+        }
+
+        .nav__links a::after {
+            content: '';
+            position: absolute;
+            bottom: -3px;
+            left: 0;
+            width: 0;
+            height: 1px;
+            background: var(--oxblood-accent);
+            transition: width 0.3s ease;
+        }
+
+        .nav__links a:hover,
+        .nav__links a:focus-visible,
+        .nav__links a.is-active {
+            color: var(--white);
+        }
+
+        .nav__links a.is-active::after {
+            width: 100%;
+        }
+
+        @media (hover: hover) {
+            .nav__links a:hover::after {
+                width: 100%;
+            }
+        }
+
+        .nav__burger {
+            display: none;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 5px;
+            cursor: pointer;
+            background: transparent;
+            border: none;
+            padding: 10px;
+            min-width: 44px;
+            min-height: 44px;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        .nav__burger span {
+            width: 24px;
+            height: 1.5px;
+            background: var(--white);
+            transition: transform 0.3s ease, opacity 0.3s ease;
+            display: block;
+        }
+
+        /* ═══════════════════════════════════════
+           BUTTONS
+           ═══════════════════════════════════════ */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.55rem;
+            padding: 0.9rem 1.85rem;
+            font-family: var(--font-body);
+            font-size: 0.75rem;
+            font-weight: 500;
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+            border: 1px solid var(--gray-700);
+            color: var(--white);
+            background: transparent;
+            cursor: pointer;
+            min-height: 46px;
+            transition: all 0.3s ease;
+        }
+
+        .btn:hover,
+        .btn:focus-visible {
+            border-color: var(--oxblood-accent);
+            color: var(--white);
+            background: rgba(107, 28, 35, 0.18);
+        }
+
+        .btn--primary {
+            background: var(--oxblood);
+            border-color: var(--oxblood);
+            color: var(--white);
+        }
+
+        .btn--primary:hover,
+        .btn--primary:focus-visible {
+            background: var(--oxblood-light);
+            border-color: var(--oxblood-light);
+            color: var(--white);
+        }
+
+        /* ═══════════════════════════════════════
+           SPLIT-HERO (Clean & Minimal)
+           ═══════════════════════════════════════ */
+        .hero {
+            min-height: 88vh;
+            min-height: 88dvh;
+            display: flex;
+            align-items: center;
+            position: relative;
+            z-index: 1;
+            padding: calc(var(--nav-height) + 3rem) 2.25rem 4rem;
+        }
+
+        .hero__inner {
+            width: 100%;
+            max-width: var(--container-max);
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1.15fr 0.85fr;
+            gap: clamp(2.5rem, 6vw, 5.5rem);
+            align-items: center;
+        }
+
+        .hero__eyebrow {
+            font-size: 0.72rem;
+            font-weight: 400;
+            letter-spacing: 0.35em;
+            text-transform: uppercase;
+            color: var(--oxblood-accent);
+            margin-bottom: 1.5rem;
+        }
+
+        .hero__name {
+            font-family: var(--font-display);
+            font-size: clamp(3.4rem, 7.5vw, 6.6rem);
+            font-weight: 300;
+            color: var(--white);
+            line-height: 0.96;
+            letter-spacing: -0.02em;
+            margin-bottom: 2rem;
+        }
+
+        .hero__roles {
+            margin-bottom: 1.75rem;
+        }
+
+        .hero__roles-primary {
+            font-family: var(--font-heading);
+            font-size: clamp(0.95rem, 1.5vw, 1.12rem);
+            font-weight: 400;
+            color: var(--white);
+            letter-spacing: 0.18em;
+            text-transform: uppercase;
+            margin-bottom: 0.45rem;
+        }
+
+        .hero__roles-secondary {
+            font-family: var(--font-heading);
+            font-size: clamp(0.82rem, 1.25vw, 0.94rem);
+            font-weight: 400;
+            color: var(--gray-300);
+            letter-spacing: 0.18em;
+            text-transform: uppercase;
+        }
+
+        .hero__claim {
+            font-family: var(--font-display);
+            font-size: clamp(1.3rem, 2.05vw, 1.6rem);
+            font-style: italic;
+            font-weight: 400;
+            color: var(--white);
+            max-width: 490px;
+            line-height: 1.48;
+            margin-bottom: 2.5rem;
+        }
+
+        .hero__actions {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .hero__actions .btn {
+            min-width: 185px;
+        }
+
+        .hero__media {
+            max-width: 420px;
+            width: 100%;
+            justify-self: end;
+        }
+
+        .hero__portrait-frame {
+            position: relative;
+            aspect-ratio: 4 / 5;
+            overflow: hidden;
+            border: 1px solid var(--hairline);
+            background: var(--black-soft);
+        }
+
+        .hero__portrait-frame img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center top;
+        }
+
+        .hero__portrait-vignette {
+            position: absolute;
+            inset: 0;
+            pointer-events: none;
+            background:
+                linear-gradient(to top, rgba(10, 10, 10, 0.45) 0%, transparent 32%),
+                radial-gradient(circle at center, transparent 58%, rgba(10, 10, 10, 0.4) 100%);
+        }
+
+        /* ═══════════════════════════════════════
+           AKTUELL-BEREICH (Großzügig & Luftig)
+           ═══════════════════════════════════════ */
+        .spotlight-band {
+            position: relative;
+            z-index: 1;
+            background: rgba(16, 16, 16, 0.9);
+            border-top: 1px solid var(--hairline);
+            border-bottom: 1px solid var(--hairline);
+            padding: clamp(3.25rem, 7vh, 5rem) 2.25rem;
+        }
+
+        .spotlight-band__inner {
+            max-width: var(--container-max);
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 2.5rem 4rem;
+            flex-wrap: wrap;
+        }
+
+        .spotlight-band__content {
+            max-width: 720px;
+        }
+
+        .spotlight-band__badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.7rem;
+            font-size: 0.7rem;
+            font-weight: 500;
+            letter-spacing: 0.25em;
+            text-transform: uppercase;
+            color: var(--oxblood-accent);
+            margin-bottom: 1rem;
+        }
+
+        .pulse-dot {
+            width: 7px;
+            height: 7px;
+            border-radius: 50%;
+            background: var(--oxblood-accent);
+            box-shadow: 0 0 0 0 rgba(173, 52, 64, 0.7);
+            animation: pulseDot 2.6s infinite;
+            flex-shrink: 0;
+        }
+
+        @keyframes pulseDot {
+            0% { box-shadow: 0 0 0 0 rgba(173, 52, 64, 0.7); }
+            70% { box-shadow: 0 0 0 9px rgba(173, 52, 64, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(173, 52, 64, 0); }
+        }
+
+        .spotlight-band__title {
+            font-family: var(--font-display);
+            font-size: clamp(1.8rem, 3.2vw, 2.5rem);
+            font-weight: 400;
+            color: var(--white);
+            line-height: 1.15;
+            margin-bottom: 0.8rem;
+        }
+
+        .spotlight-band__roles {
+            font-size: 1rem;
+            color: var(--white);
+            font-weight: 400;
+            margin-bottom: 0.4rem;
+        }
+
+        .spotlight-band__meta {
+            font-size: 0.92rem;
+            color: var(--text-body);
+            line-height: 1.65;
+        }
+
+        .spotlight-band__action {
+            flex-shrink: 0;
+        }
+
+        /* ═══════════════════════════════════════
+           VIER BEREICHE — GLEICHWERTIG IN FARBE
+           ═══════════════════════════════════════ */
+        .areas-section {
+            position: relative;
+            z-index: 1;
+            padding: 0;
+        }
+
+        .areas {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 3px;
+            background: var(--black);
+        }
+
+        .area-card {
+            position: relative;
+            aspect-ratio: 3 / 4;
+            overflow: hidden;
+            display: block;
+            background: var(--black);
+        }
+
+        .area-card__image {
+            position: absolute;
+            inset: 0;
+            background-size: cover;
+            background-position: center 22%;
+            transition: transform 0.8s cubic-bezier(0.16, 1, 0.3, 1), filter 0.6s ease;
+            filter: grayscale(12%) saturate(0.96) contrast(1.04) brightness(0.96);
+        }
+
+        @media (hover: hover) {
+            .area-card:hover .area-card__image {
+                transform: scale(1.04);
+                filter: grayscale(0%) saturate(1.08) contrast(1.06) brightness(1.05);
+            }
+        }
+
+        .area-card__overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(
+                to top,
+                rgba(10, 10, 10, 0.86) 0%,
+                rgba(10, 10, 10, 0.22) 34%,
+                transparent 62%
+            );
+        }
+
+        .area-card__content {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            padding: 2.15rem 1.85rem;
+        }
+
+        .area-card__title {
+            font-family: var(--font-display);
+            font-size: clamp(1.65rem, 2.4vw, 2.2rem);
+            font-weight: 400;
+            color: var(--white);
+            margin-bottom: 0.55rem;
+            line-height: 1.1;
+            text-shadow: 0 2px 16px rgba(0, 0, 0, 0.45);
+        }
+
+        .area-card__link {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-size: 0.72rem;
+            font-weight: 500;
+            letter-spacing: 0.16em;
+            text-transform: uppercase;
+            color: var(--white);
+            transition: gap 0.3s ease, color 0.3s ease;
+        }
+
+        .area-card__link::before {
+            content: '';
+            width: 18px;
+            height: 1px;
+            background: var(--oxblood-accent);
+            transition: width 0.3s ease;
+        }
+
+        @media (hover: hover) {
+            .area-card:hover .area-card__link {
+                gap: 0.85rem;
+                color: var(--white);
+            }
+            .area-card:hover .area-card__link::before {
+                width: 28px;
+            }
+        }
+
+        /* ═══════════════════════════════════════
+           SECTIONS — ALLGEMEIN
+           ═══════════════════════════════════════ */
+        .section {
+            position: relative;
+            z-index: 1;
+            padding: var(--section-padding) 2.25rem;
+        }
+
+        .section--dark {
+            background: rgba(18, 18, 18, 0.88);
+            border-top: 1px solid var(--hairline);
+        }
+
+        .section--accent {
+            background: rgba(22, 22, 22, 0.88);
+            border-top: 1px solid var(--hairline);
+        }
+
+        .container {
+            max-width: var(--container-max);
+            margin: 0 auto;
+        }
+
+        .container--narrow {
+            max-width: var(--container-narrow);
+            margin: 0 auto;
+        }
+
+        .section__header {
+            margin-bottom: 3.5rem;
+        }
+
+        .section__label {
+            font-size: 0.72rem;
+            font-weight: 500;
+            letter-spacing: 0.3em;
+            text-transform: uppercase;
+            color: var(--oxblood-accent);
+            margin-bottom: 0.85rem;
+        }
+
+        .section__title {
+            font-family: var(--font-heading);
+            font-size: clamp(1.8rem, 3.8vw, 2.65rem);
+            font-weight: 400;
+            color: var(--white);
+            line-height: 1.2;
+            letter-spacing: 0.04em;
+        }
+
+        .section__divider {
+            width: 56px;
+            height: 1px;
+            background: var(--oxblood);
+            margin-top: 1.35rem;
+        }
+
+        .section__intro {
+            color: var(--gray-300);
+            font-size: 0.96rem;
+            max-width: 600px;
+            margin-top: 1.5rem;
+            line-height: 1.75;
+        }
+
+        /* ═══════════════════════════════════════
+           VITA-ECKDATEN (Gerahmter Kasten)
+           ═══════════════════════════════════════ */
+        .vita-facts-box {
+            margin-top: 2.5rem;
+            padding: 1.5rem 1.85rem;
+            background: var(--gray-900);
+            border: 1px solid var(--hairline);
+            border-left: 2px solid var(--oxblood);
+        }
+
+        .vita-facts-box__title {
+            font-family: var(--font-heading);
+            font-size: 0.78rem;
+            font-weight: 500;
+            letter-spacing: 0.22em;
+            text-transform: uppercase;
+            color: var(--oxblood-accent);
+            margin-bottom: 0.65rem;
+        }
+
+        .vita-facts {
+            font-size: 0.94rem;
+            color: var(--white);
+            line-height: 1.85;
+        }
+
+        .vita-facts strong {
+            color: var(--white);
+            font-weight: 500;
+        }
+
+        .vita-facts__sep {
+            color: var(--oxblood-accent);
+            margin: 0 0.55rem;
+        }
+
+        /* ═══════════════════════════════════════
+           SCHAUSPIEL — SHOWREEL FEATURE
+           ═══════════════════════════════════════ */
+        .showreel-feature {
+            display: grid;
+            grid-template-columns: 1.5fr 1fr;
+            background: var(--gray-900);
+            border: 1px solid var(--hairline);
+            margin-bottom: 3.5rem;
+            overflow: hidden;
+            transition: border-color 0.3s ease;
+        }
+
+        .showreel-feature:hover,
+        .showreel-feature:focus-within {
+            border-color: var(--oxblood);
+        }
+
+        .showreel-feature__info {
+            padding: 2.25rem 2.5rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            gap: 0.75rem;
+        }
+
+        .showreel-feature__label {
+            font-size: 0.68rem;
+            font-weight: 500;
+            letter-spacing: 0.24em;
+            text-transform: uppercase;
+            color: var(--oxblood-accent);
+        }
+
+        .showreel-feature__title {
+            font-family: var(--font-display);
+            font-size: clamp(1.5rem, 2.4vw, 1.95rem);
+            font-weight: 400;
+            color: var(--white);
+            line-height: 1.22;
+        }
+
+        .showreel-feature__meta {
+            font-size: 0.88rem;
+            color: var(--gray-400);
+        }
+
+        /* ═══════════════════════════════════════
+           SCHAUSPIEL — VITA-TABELLE
+           ═══════════════════════════════════════ */
+        .roles-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .roles-table th {
+            font-size: 0.68rem;
+            font-weight: 500;
+            letter-spacing: 0.18em;
+            text-transform: uppercase;
+            color: var(--gray-500);
+            text-align: left;
+            padding: 0.85rem 1rem 0.85rem 0;
+            border-bottom: 1px solid var(--hairline-strong);
+            white-space: nowrap;
+        }
+
+        .roles-table td {
+            padding: 1.1rem 1rem 1.1rem 0;
+            border-bottom: 1px solid var(--hairline);
+            font-size: 0.94rem;
+            vertical-align: top;
+            transition: color 0.25s ease;
+        }
+
+        .roles-table tbody tr:hover td {
+            color: var(--white);
+        }
+
+        .roles-table tr.is-featured td {
+            border-bottom-color: rgba(143, 40, 50, 0.5);
+        }
+
+        .roles-table th:first-child {
+            text-align: right;
+            padding-right: 1.75rem;
+        }
+
+        .roles-table .year {
+            color: var(--oxblood-accent);
+            font-family: var(--font-display);
+            font-size: 1.12rem;
+            white-space: nowrap;
+            width: 150px;
+            text-align: right;
+            padding-right: 1.75rem;
+        }
+
+        .badge-current {
+            display: inline-block;
+            margin-right: 0.5rem;
+            padding: 0.12rem 0.45rem;
+            font-family: var(--font-body);
+            font-size: 0.6rem;
+            font-weight: 500;
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+            background: var(--oxblood);
+            color: var(--white);
+            vertical-align: middle;
+        }
+
+        .roles-table .role-name {
+            font-family: var(--font-display);
+            font-size: 1.18rem;
+            font-weight: 500;
+            color: var(--white);
+        }
+
+        .roles-table .production {
+            font-style: italic;
+            color: var(--text-body);
+        }
+
+        .roles-table .venue {
+            color: var(--gray-300);
+            font-size: 0.92rem;
+        }
+
+        .vita-actions {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            flex-wrap: wrap;
+            margin-top: 1.65rem;
+        }
+
+        /* ═══════════════════════════════════════
+           BÜHNENFOTO-GALERIE (4:5)
+           ═══════════════════════════════════════ */
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 8px;
+            margin-top: 4rem;
+        }
+
+        .gallery-grid__item {
+            position: relative;
+            aspect-ratio: 4 / 5;
+            overflow: hidden;
+            border: 1px solid var(--hairline);
+            background: var(--black-soft);
+            padding: 0;
+            cursor: pointer;
+            text-align: left;
+            display: block;
+            width: 100%;
+        }
+
+        .gallery-grid__item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            filter: contrast(1.04) brightness(0.92);
+            transition: transform 0.65s cubic-bezier(0.16, 1, 0.3, 1), filter 0.5s ease;
+        }
+
+        .gallery-grid__caption {
+            position: absolute;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            padding: 2rem 1rem 0.95rem;
+            background: linear-gradient(to top, rgba(10, 10, 10, 0.9) 0%, transparent 100%);
+            opacity: 0;
+            transform: translateY(6px);
+            transition: opacity 0.35s ease, transform 0.35s ease;
+        }
+
+        .gallery-grid__role {
+            display: block;
+            font-family: var(--font-display);
+            font-size: 1.1rem;
+            color: var(--white);
+            line-height: 1.2;
+        }
+
+        .gallery-grid__play {
+            display: block;
+            font-size: 0.72rem;
+            letter-spacing: 0.08em;
+            color: var(--gray-300);
+            margin-top: 0.15rem;
+        }
+
+        @media (hover: hover) {
+            .gallery-grid__item:hover img,
+            .gallery-grid__item:focus-visible img {
+                filter: grayscale(0%) brightness(1);
+                transform: scale(1.04);
+            }
+            .gallery-grid__item:hover .gallery-grid__caption,
+            .gallery-grid__item:focus-visible .gallery-grid__caption {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @media (hover: none) {
+            .gallery-grid__caption {
+                opacity: 1;
+                transform: none;
+            }
+        }
+
+        /* ═══════════════════════════════════════
+           GESANG — VIDEO EMBEDS
+           ═══════════════════════════════════════ */
+        .video-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1.75rem;
+        }
+
+        .video-card {
+            background: var(--gray-900);
+            border: 1px solid var(--hairline);
+            overflow: hidden;
+            transition: border-color 0.3s ease;
+        }
+
+        .video-card:hover,
+        .video-card:focus-within {
+            border-color: var(--oxblood);
+        }
+
+        .video-card__embed {
+            aspect-ratio: 16 / 9;
+            background: var(--black-soft);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .video-card__embed iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        .yt-lite {
+            position: relative;
+            cursor: pointer;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        .yt-lite img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: opacity 0.35s ease, transform 0.5s ease;
+        }
+
+        @media (hover: hover) {
+            .yt-lite:hover img {
+                opacity: 0.75;
+                transform: scale(1.02);
+            }
+        }
+
+        .yt-play {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            transition: transform 0.3s ease;
+            pointer-events: none;
+        }
+
+        @media (hover: hover) {
+            .yt-lite:hover .yt-play {
+                transform: translate(-50%, -50%) scale(1.08);
+            }
+        }
+
+        .yt-play svg {
+            filter: drop-shadow(0 4px 16px rgba(0, 0, 0, 0.6));
+            display: block;
+        }
+
+        .video-card__info {
+            padding: 1.25rem 1.35rem;
+        }
+
+        .video-card__title {
+            font-family: var(--font-display);
+            font-size: 1.22rem;
+            font-weight: 400;
+            color: var(--white);
+            margin-bottom: 0.2rem;
+        }
+
+        .video-card__meta {
+            font-size: 0.82rem;
+            color: var(--gray-400);
+        }
+
+        /* ═══════════════════════════════════════
+           KOMPOSITIONEN — AUDIO-PLAYER & SOUNDCLOUD
+           ═══════════════════════════════════════ */
+        .release-feature {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1.5rem 2.5rem;
+            flex-wrap: wrap;
+            background: rgba(107, 28, 35, 0.12);
+            border: 1px solid rgba(107, 28, 35, 0.45);
+            padding: 1.85rem 2rem;
+            margin-bottom: 3rem;
+        }
+
+        .release-feature__eyebrow {
+            font-size: 0.68rem;
+            font-weight: 500;
+            letter-spacing: 0.24em;
+            text-transform: uppercase;
+            color: var(--oxblood-accent);
+            margin-bottom: 0.4rem;
+        }
+
+        .release-feature__title {
+            font-family: var(--font-display);
+            font-size: clamp(1.5rem, 3vw, 2rem);
+            color: var(--white);
+            font-weight: 400;
+            margin-bottom: 0.25rem;
+        }
+
+        .release-feature__desc {
+            font-size: 0.9rem;
+            color: var(--gray-300);
+        }
+
+        .comp-group {
+            margin-top: 2.75rem;
+        }
+
+        .comp-category {
+            font-family: var(--font-heading);
+            font-size: 0.92rem;
+            letter-spacing: 0.16em;
+            text-transform: uppercase;
+            color: var(--white);
+            margin-bottom: 1.15rem;
+            font-weight: 400;
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .comp-category::after {
+            content: '';
+            flex: 1;
+            height: 1px;
+            background: var(--hairline);
+        }
+
+        .audio-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1rem;
+        }
+
+        .audio-track {
+            display: flex;
+            align-items: center;
+            gap: 1.15rem;
+            background: var(--gray-900);
+            border: 1px solid var(--hairline);
+            padding: 1rem 1.25rem;
+            min-height: 86px;
+            transition: border-color 0.3s ease, background-color 0.3s ease;
+        }
+
+        .audio-track:hover,
+        .audio-track.is-playing {
+            border-color: var(--oxblood);
+            background: var(--black-soft);
+        }
+
+        .audio-track.is-embed {
+            display: block;
+            padding: 0;
+            border: none;
+            background: transparent;
+        }
+
+        .audio-track__btn {
+            width: 46px;
+            height: 46px;
+            border-radius: 50%;
+            background: var(--oxblood);
+            border: none;
+            color: var(--white);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            cursor: pointer;
+            transition: transform 0.25s ease, background-color 0.25s ease;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        .audio-track__btn:hover,
+        .audio-track__btn:focus-visible {
+            background: var(--oxblood-light);
+            transform: scale(1.06);
+        }
+
+        .audio-track__btn svg {
+            width: 18px;
+            height: 18px;
+            fill: currentColor;
+        }
+
+        .audio-track__btn svg[hidden] {
+            display: none !important;
+        }
+
+        .audio-track__btn .icon-play {
+            margin-left: 3px;
+        }
+
+        .audio-track__body {
+            flex: 1;
+            min-width: 0;
+        }
+
+        .audio-track__top {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            gap: 0.75rem;
+            margin-bottom: 0.15rem;
+        }
+
+        .audio-track__title {
+            font-family: var(--font-display);
+            font-size: 1.22rem;
+            color: var(--white);
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+
+        .audio-track__time {
+            font-size: 0.72rem;
+            font-variant-numeric: tabular-nums;
+            color: var(--gray-400);
+            white-space: nowrap;
+            flex-shrink: 0;
+        }
+
+        .audio-track__meta {
+            font-size: 0.72rem;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            color: var(--gray-500);
+            margin-bottom: 0.55rem;
+        }
+
+        .audio-track__progress {
+            position: relative;
+            height: 5px;
+            background: var(--gray-800);
+            cursor: pointer;
+            overflow: hidden;
+            border-radius: 1px;
+        }
+
+        .audio-track__fill {
+            position: absolute;
+            left: 0;
+            top: 0;
+            bottom: 0;
+            width: 0%;
+            background: var(--oxblood-accent);
+            transition: width 0.1s linear;
+        }
+
+        /* SoundCloud Player (Gethsemane) */
+        .sc-fake {
+            display: flex;
+            align-items: center;
+            background: var(--gray-900);
+            border: 1px solid var(--hairline);
+            min-height: 130px;
+            padding: 1.25rem 1.5rem;
+            cursor: pointer;
+            transition: border-color 0.3s ease, background-color 0.3s ease;
+            width: 100%;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        .sc-fake:hover,
+        .sc-fake:focus-visible {
+            border-color: var(--oxblood);
+            background: var(--black-soft);
+        }
+
+        .sc-fake__play {
+            width: 54px;
+            height: 54px;
+            background: var(--oxblood);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            margin-right: 1.4rem;
+            transition: transform 0.3s ease, background-color 0.3s ease;
+        }
+
+        .sc-fake__play svg {
+            fill: var(--white);
+            width: 21px;
+            height: 21px;
+            margin-left: 3px;
+        }
+
+        .sc-fake:hover .sc-fake__play,
+        .sc-fake:focus-visible .sc-fake__play {
+            transform: scale(1.07);
+            background: var(--oxblood-light);
+        }
+
+        .sc-fake__info {
+            flex-grow: 1;
+            min-width: 0;
+        }
+
+        .sc-fake__title {
+            color: var(--white);
+            font-family: var(--font-display);
+            font-size: 1.32rem;
+            margin-bottom: 0.15rem;
+        }
+
+        .sc-fake__meta {
+            color: var(--gray-400);
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            letter-spacing: 0.12em;
+            margin-bottom: 0.7rem;
+        }
+
+        .sc-fake__waveform {
+            height: 30px;
+            width: 100%;
+            background-image: url("data:image/svg+xml,%3Csvg preserveAspectRatio='none' viewBox='0 0 200 40' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%23888888'%3E%3Crect x='0' y='15' width='2' height='10' rx='1'/%3E%3Crect x='4' y='10' width='2' height='20' rx='1'/%3E%3Crect x='8' y='5' width='2' height='30' rx='1'/%3E%3Crect x='12' y='12' width='2' height='16' rx='1'/%3E%3Crect x='16' y='8' width='2' height='24' rx='1'/%3E%3Crect x='20' y='18' width='2' height='4' rx='1'/%3E%3Crect x='24' y='2' width='2' height='36' rx='1'/%3E%3Crect x='28' y='14' width='2' height='12' rx='1'/%3E%3Crect x='32' y='6' width='2' height='28' rx='1'/%3E%3Crect x='36' y='16' width='2' height='8' rx='1'/%3E%3Crect x='40' y='11' width='2' height='18' rx='1'/%3E%3Crect x='44' y='7' width='2' height='26' rx='1'/%3E%3Crect x='48' y='15' width='2' height='10' rx='1'/%3E%3Crect x='52' y='3' width='2' height='34' rx='1'/%3E%3Crect x='56' y='9' width='2' height='22' rx='1'/%3E%3Crect x='60' y='17' width='2' height='6' rx='1'/%3E%3Crect x='64' y='12' width='2' height='16' rx='1'/%3E%3Crect x='68' y='5' width='2' height='30' rx='1'/%3E%3Crect x='72' y='14' width='2' height='12' rx='1'/%3E%3Crect x='76' y='8' width='2' height='24' rx='1'/%3E%3Crect x='80' y='1' width='2' height='38' rx='1'/%3E%3Crect x='84' y='13' width='2' height='14' rx='1'/%3E%3Crect x='88' y='10' width='2' height='20' rx='1'/%3E%3Crect x='92' y='16' width='2' height='8' rx='1'/%3E%3Crect x='96' y='4' width='2' height='32' rx='1'/%3E%3Crect x='100' y='11' width='2' height='18' rx='1'/%3E%3Crect x='104' y='7' width='2' height='26' rx='1'/%3E%3Crect x='108' y='15' width='2' height='10' rx='1'/%3E%3Crect x='112' y='2' width='2' height='36' rx='1'/%3E%3Crect x='116' y='12' width='2' height='16' rx='1'/%3E%3Crect x='120' y='9' width='2' height='22' rx='1'/%3E%3Crect x='124' y='17' width='2' height='6' rx='1'/%3E%3Crect x='128' y='6' width='2' height='28' rx='1'/%3E%3Crect x='132' y='14' width='2' height='12' rx='1'/%3E%3Crect x='136' y='5' width='2' height='30' rx='1'/%3E%3Crect x='140' y='11' width='2' height='18' rx='1'/%3E%3Crect x='144' y='3' width='2' height='34' rx='1'/%3E%3Crect x='148' y='16' width='2' height='8' rx='1'/%3E%3Crect x='152' y='8' width='2' height='24' rx='1'/%3E%3Crect x='156' y='13' width='2' height='14' rx='1'/%3E%3Crect x='160' y='1' width='2' height='38' rx='1'/%3E%3Crect x='164' y='10' width='2' height='20' rx='1'/%3E%3Crect x='168' y='7' width='2' height='26' rx='1'/%3E%3Crect x='172' y='15' width='2' height='10' rx='1'/%3E%3Crect x='176' y='4' width='2' height='32' rx='1'/%3E%3Crect x='180' y='12' width='2' height='16' rx='1'/%3E%3Crect x='184' y='9' width='2' height='22' rx='1'/%3E%3Crect x='188' y='17' width='2' height='6' rx='1'/%3E%3Crect x='192' y='6' width='2' height='28' rx='1'/%3E%3Crect x='196' y='14' width='2' height='12' rx='1'/%3E%3C/g%3E%3C/svg%3E");
+            background-size: 100% 100%;
+            background-repeat: no-repeat;
+            opacity: 0.35;
+            transition: opacity 0.3s ease;
+        }
+
+        .sc-fake:hover .sc-fake__waveform,
+        .sc-fake:focus-visible .sc-fake__waveform {
+            opacity: 0.8;
+        }
+
+        /* ═══════════════════════════════════════
+           AUTOR — LITERATUR & BÜHNENWERKE
+           ═══════════════════════════════════════ */
+        .reading-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1.5rem;
+            margin-top: 1.25rem;
+        }
+
+        .reading-grid--three {
+            grid-template-columns: repeat(3, 1fr);
+        }
+
+        .reading-card {
+            background: var(--gray-900);
+            border: 1px solid var(--hairline);
+            padding: 2rem;
+            text-align: left;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            gap: 1.15rem;
+            cursor: pointer;
+            transition: border-color 0.3s ease, transform 0.3s ease, background-color 0.3s ease;
+            font-family: inherit;
+            color: inherit;
+            width: 100%;
+        }
+
+        .reading-card:hover,
+        .reading-card:focus-visible {
+            border-color: var(--oxblood);
+            background: var(--black-soft);
+            transform: translateY(-4px);
+        }
+
+        .reading-card__tag {
+            font-size: 0.66rem;
+            font-weight: 500;
+            letter-spacing: 0.18em;
+            text-transform: uppercase;
+            color: var(--oxblood-accent);
+            margin-bottom: 0.55rem;
+            display: block;
+        }
+
+        .reading-card__title {
+            font-family: var(--font-display);
+            font-size: 1.5rem;
+            font-weight: 400;
+            color: var(--white);
+            line-height: 1.22;
+            margin-bottom: 0.55rem;
+        }
+
+        .reading-card__credit {
+            font-size: 0.84rem;
+            color: var(--gray-300);
+            margin-bottom: 0.7rem;
+            line-height: 1.5;
+        }
+
+        .reading-card__desc {
+            font-size: 0.92rem;
+            color: var(--text-body);
+            line-height: 1.68;
+        }
+
+        .reading-card__link {
+            font-size: 0.72rem;
+            font-weight: 500;
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+            color: var(--oxblood-accent);
+            display: inline-flex;
+            align-items: center;
+            gap: 0.45rem;
+            transition: gap 0.3s ease, color 0.3s ease;
+        }
+
+        .reading-card:hover .reading-card__link {
+            gap: 0.85rem;
+            color: var(--white);
+        }
+
+        /* ═══════════════════════════════════════
+           ÜBER MICH
+           ═══════════════════════════════════════ */
+        .about-layout {
+            display: grid;
+            grid-template-columns: 0.82fr 1.18fr;
+            gap: clamp(2.5rem, 5vw, 5rem);
+            align-items: start;
+        }
+
+        .about-media {
+            position: relative;
+            aspect-ratio: 4 / 5;
+            overflow: hidden;
+            border: 1px solid var(--hairline);
+            background: var(--black-soft);
+        }
+
+        .about-media img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center top;
+        }
+
+        .about-media__vignette {
+            position: absolute;
+            inset: 0;
+            pointer-events: none;
+            background:
+                linear-gradient(to top, rgba(10, 10, 10, 0.38) 0%, transparent 30%),
+                radial-gradient(circle at center, transparent 58%, rgba(10, 10, 10, 0.35) 100%);
+        }
+
+        .about-quote {
+            font-family: var(--font-display);
+            font-size: clamp(1.32rem, 2vw, 1.62rem);
+            font-style: italic;
+            font-weight: 300;
+            color: var(--white);
+            line-height: 1.52;
+            border-left: 1px solid var(--oxblood);
+            padding-left: 1.5rem;
+            margin-bottom: 2.25rem;
+        }
+
+        .about-text p {
+            margin-bottom: 1.35rem;
+            color: var(--white);
+            font-size: 0.98rem;
+            line-height: 1.8;
+        }
+
+        .about-text p:last-child {
+            margin-bottom: 0;
+        }
+
+        /* ═══════════════════════════════════════
+           KONTAKT
+           ═══════════════════════════════════════ */
+        .contact-section {
+            text-align: center;
+            padding: var(--section-padding) 2.25rem;
+            position: relative;
+            z-index: 1;
+            border-top: 1px solid var(--hairline);
+        }
+
+        .contact-section::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(ellipse at 50% 100%, var(--oxblood-glow) 0%, transparent 62%);
+            pointer-events: none;
+        }
+
+        .contact__title {
+            font-family: var(--font-display);
+            font-size: clamp(2.2rem, 5vw, 3.5rem);
+            font-weight: 300;
+            color: var(--white);
+            margin-bottom: 0.9rem;
+            position: relative;
+        }
+
+        .contact__subtitle {
+            color: var(--gray-300);
+            margin-bottom: 2.5rem;
+            font-size: 0.98rem;
+            position: relative;
+        }
+
+        .contact-links {
+            display: flex;
+            justify-content: center;
+            gap: 0.85rem;
+            flex-wrap: wrap;
+            position: relative;
+        }
+
+        /* ═══════════════════════════════════════
+           FOOTER (Alle Links einmalig & sauber)
+           ═══════════════════════════════════════ */
+        .footer {
+            position: relative;
+            z-index: 1;
+            padding: 2.5rem 2.25rem;
+            border-top: 1px solid var(--hairline);
+            background: rgba(10, 10, 10, 0.94);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1rem 2rem;
+            flex-wrap: wrap;
+            font-size: 0.78rem;
+            color: var(--gray-400);
+        }
+
+        .footer__social {
+            display: flex;
+            gap: 1.5rem;
+            flex-wrap: wrap;
+        }
+
+        .footer__social a {
+            color: var(--gray-400);
+            font-size: 0.74rem;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+        }
+
+        .footer__social a:hover {
+            color: var(--white);
+        }
+
+        /* ═══════════════════════════════════════
+           MODALS (Leseprobe & Lightbox)
+           ═══════════════════════════════════════ */
+        .text-modal {
+            position: fixed;
+            inset: 0;
+            background: rgba(10, 10, 10, 0.94);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            z-index: 9999;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            padding: 1.25rem;
+        }
+
+        .text-modal.active {
+            display: flex;
+        }
+
+        .text-modal__box {
+            background: var(--gray-900);
+            border: 1px solid var(--hairline-strong);
+            width: 100%;
+            max-width: 720px;
+            position: relative;
+            max-height: 90vh;
+            max-height: 90dvh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .text-modal__header {
+            padding: 1.75rem 3.5rem 1.5rem 2rem;
+            border-bottom: 1px solid var(--hairline);
+            flex-shrink: 0;
+        }
+
+        .text-modal__eyebrow {
+            font-size: 0.66rem;
+            letter-spacing: 0.22em;
+            text-transform: uppercase;
+            color: var(--oxblood-accent);
+            margin-bottom: 0.25rem;
+        }
+
+        .text-modal__title {
+            font-family: var(--font-display);
+            font-size: 1.85rem;
+            font-weight: 400;
+            color: var(--white);
+            line-height: 1.2;
+        }
+
+        .text-modal__content-area {
+            position: relative;
+            padding: 2rem 2.5rem;
+            overflow-y: auto;
+            color: var(--text-body);
+            line-height: 1.85;
+            font-size: 1.04rem;
+            font-family: 'Georgia', serif;
+        }
+
+        .text-modal__content-area::-webkit-scrollbar {
+            width: 6px;
+        }
+        .text-modal__content-area::-webkit-scrollbar-track {
+            background: var(--gray-900);
+        }
+        .text-modal__content-area::-webkit-scrollbar-thumb {
+            background: var(--gray-700);
+            border-radius: 3px;
+        }
+
+        #modalBody p {
+            text-align: justify;
+            hyphens: auto;
+            margin-bottom: 1.4em;
+        }
+
+        .text-modal__fade {
+            height: 120px;
+            margin-top: -120px;
+            position: relative;
+            pointer-events: none;
+            background: linear-gradient(to bottom, rgba(24, 24, 24, 0) 0%, var(--gray-900) 72%, var(--gray-900) 100%);
+        }
+
+        .text-modal__fade[hidden] {
+            display: none;
+        }
+
+        .text-modal__close {
+            position: absolute;
+            top: 1rem;
+            right: 1rem;
+            width: 44px;
+            height: 44px;
+            background: transparent;
+            border: none;
+            color: var(--gray-300);
+            font-size: 2rem;
+            line-height: 1;
+            cursor: pointer;
+            transition: color 0.25s ease;
+        }
+
+        .text-modal__close:hover {
+            color: var(--white);
+        }
+
+        .text-modal__footer {
+            padding: 1.5rem 2rem;
+            border-top: 1px solid var(--hairline);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1rem;
+            flex-wrap: wrap;
+            flex-shrink: 0;
+        }
+
+        .text-modal__footer p {
+            color: var(--gray-400);
+            font-size: 0.88rem;
+        }
+
+        /* Bilder-Lightbox mit Vor/Zurück */
+        .image-modal {
+            position: fixed;
+            inset: 0;
+            background: rgba(10, 10, 10, 0.97);
+            backdrop-filter: blur(15px);
+            -webkit-backdrop-filter: blur(15px);
+            z-index: 10000;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 2rem 4.5rem;
+            opacity: 0;
+            visibility: hidden;
+            pointer-events: none;
+            transition: opacity 0.3s ease, visibility 0.3s;
+        }
+
+        .image-modal.active {
+            opacity: 1;
+            visibility: visible;
+            pointer-events: auto;
+        }
+
+        .image-modal__img {
+            max-width: 100%;
+            max-height: 74vh;
+            object-fit: contain;
+            box-shadow: 0 24px 60px rgba(0, 0, 0, 0.9);
+            border: 1px solid var(--hairline-strong);
+            transform: scale(0.92);
+            opacity: 0;
+            transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.35s ease;
+        }
+
+        .image-modal.active .image-modal__img {
+            transform: scale(1);
+            opacity: 1;
+        }
+
+        .image-modal__meta {
+            margin-top: 1.35rem;
+            text-align: center;
+            max-width: 720px;
+        }
+
+        .image-modal__caption {
+            color: var(--white);
+            font-family: var(--font-display);
+            font-size: 1.35rem;
+            margin-bottom: 0.25rem;
+        }
+
+        .image-modal__counter {
+            font-size: 0.72rem;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            color: var(--gray-400);
+        }
+
+        .image-modal__close {
+            position: absolute;
+            top: 1.25rem;
+            right: 1.5rem;
+            width: 48px;
+            height: 48px;
+            background: transparent;
+            border: none;
+            color: var(--white);
+            font-size: 2.5rem;
+            cursor: pointer;
+            line-height: 1;
+            transition: color 0.25s ease;
+        }
+
+        .image-modal__close:hover {
+            color: var(--oxblood-accent);
+        }
+
+        .image-modal__nav {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 48px;
+            height: 48px;
+            border-radius: 50%;
+            border: 1px solid var(--hairline-strong);
+            background: rgba(18, 18, 18, 0.78);
+            color: var(--white);
+            font-size: 1.5rem;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: border-color 0.25s ease, background-color 0.25s ease;
+        }
+
+        .image-modal__nav:hover {
+            border-color: var(--oxblood);
+            background: var(--oxblood);
+        }
+
+        .image-modal__nav--prev { left: 1.25rem; }
+        .image-modal__nav--next { right: 1.25rem; }
+
+        /* ═══════════════════════════════════════
+           SCROLL REVEAL ANIMATIONEN
+           ═══════════════════════════════════════ */
+        .reveal {
+            opacity: 0;
+            transform: translateY(24px);
+            transition: opacity 0.75s ease, transform 0.75s ease;
+        }
+
+        .reveal.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .stagger > * {
+            opacity: 0;
+            transform: translateY(18px);
+            transition: opacity 0.6s ease, transform 0.6s ease;
+        }
+
+        .stagger.visible > *:nth-child(1) { transition-delay: 0s; }
+        .stagger.visible > *:nth-child(2) { transition-delay: 0.08s; }
+        .stagger.visible > *:nth-child(3) { transition-delay: 0.16s; }
+        .stagger.visible > *:nth-child(4) { transition-delay: 0.24s; }
+
+        .stagger.visible > * {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* ═══════════════════════════════════════
+           RESPONSIVE — TABLET (≤ 1100px)
+           ═══════════════════════════════════════ */
+        @media (max-width: 1100px) {
+            .areas {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .area-card {
+                aspect-ratio: 4 / 3;
+            }
+
+            .reading-grid--three {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        /* ═══════════════════════════════════════
+           RESPONSIVE — MOBILE & SMALL TABLET (≤ 900px)
+           ═══════════════════════════════════════ */
+        @media (max-width: 900px) {
+            :root {
+                --nav-height: 62px;
+                --section-padding: clamp(3.5rem, 8vh, 5rem);
+            }
+
+            .nav {
+                padding: 0.85rem 1.25rem;
+            }
+
+            .nav.scrolled {
+                padding: 0.7rem 1.25rem;
+            }
+
+            .nav__logo {
+                font-size: 1.08rem;
+            }
+
+            .nav__burger {
+                display: flex;
+                position: relative;
+                z-index: 101;
+            }
+
+            .nav__burger.active span:nth-child(1) {
+                transform: translateY(6.5px) rotate(45deg);
+            }
+            .nav__burger.active span:nth-child(2) {
+                opacity: 0;
+            }
+            .nav__burger.active span:nth-child(3) {
+                transform: translateY(-6.5px) rotate(-45deg);
+            }
+
+            .nav__links {
+                position: fixed;
+                top: 0;
+                right: -100%;
+                width: 100%;
+                height: 100vh;
+                height: 100dvh;
+                background: rgba(10, 10, 10, 0.98);
+                backdrop-filter: blur(16px);
+                -webkit-backdrop-filter: blur(16px);
+                flex-direction: column;
+                justify-content: center;
+                gap: 2rem;
+                transition: right 0.45s cubic-bezier(0.77, 0.2, 0.05, 1);
+                z-index: 99;
+            }
+
+            .nav__links.active {
+                right: 0;
+            }
+
+            .nav__links a {
+                font-size: 0.95rem;
+                padding: 0.4rem 1rem;
+            }
+
+            .hero {
+                min-height: auto;
+                padding: calc(var(--nav-height) + 2rem) 1.25rem 3.25rem;
+            }
+
+            .hero__inner {
+                grid-template-columns: 1fr;
+                gap: 2.5rem;
+            }
+
+            .hero__media {
+                justify-self: center;
+                max-width: 340px;
+            }
+
+            .spotlight-band {
+                padding: 2.75rem 1.25rem;
+            }
+
+            .section {
+                padding: var(--section-padding) 1.25rem;
+            }
+
+            .section__header {
+                margin-bottom: 2.5rem;
+            }
+
+            .showreel-feature,
+            .video-grid,
+            .audio-grid,
+            .reading-grid,
+            .reading-grid--three,
+            .about-layout {
+                grid-template-columns: 1fr;
+            }
+
+            .showreel-feature__info {
+                padding: 1.5rem;
+            }
+
+            .about-media {
+                max-width: 360px;
+                width: 100%;
+                margin: 0 auto;
+            }
+
+            .img-komp {
+                background-position: center 20%;
+            }
+
+            .image-modal {
+                padding: 1.5rem 1rem;
+            }
+
+            .image-modal__nav {
+                top: auto;
+                bottom: 1.25rem;
+                transform: none;
+            }
+            .image-modal__nav--prev { left: calc(50% - 62px); }
+            .image-modal__nav--next { right: calc(50% - 62px); }
+        }
+
+        /* ═══════════════════════════════════════
+           RESPONSIVE — SMARTPHONE (≤ 768px)
+           Rollen-Tabelle wird zu sauberen Karten
+           ═══════════════════════════════════════ */
+        @media (max-width: 768px) {
+            .roles-table thead {
+                display: none;
+            }
+
+            .roles-table,
+            .roles-table tbody {
+                display: block;
+                width: 100%;
+            }
+
+            .roles-table tr {
+                display: grid;
+                grid-template-columns: 1fr auto;
+                gap: 0.25rem 1rem;
+                padding: 1.15rem 0;
+                border-bottom: 1px solid var(--hairline);
+            }
+
+            .roles-table tr.is-featured {
+                border-bottom-color: rgba(143, 40, 50, 0.5);
+            }
+
+            .roles-table td {
+                display: block;
+                padding: 0;
+                border: none;
+            }
+
+            .roles-table .role-name {
+                grid-column: 1;
+                grid-row: 1;
+            }
+
+            .roles-table .year {
+                grid-column: 2;
+                grid-row: 1;
+                width: auto;
+                text-align: right;
+            }
+
+            .roles-table .production {
+                grid-column: 1 / -1;
+                grid-row: 2;
+            }
+
+            .roles-table .venue {
+                grid-column: 1 / -1;
+                grid-row: 3;
+                font-size: 0.85rem;
+            }
+        }
+
+        /* ═══════════════════════════════════════
+           RESPONSIVE — SMALL MOBILE (≤ 600px)
+           ═══════════════════════════════════════ */
+        @media (max-width: 600px) {
+            .hero__actions {
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                gap: 0.65rem;
+                width: 100%;
+            }
+
+            .hero__actions .btn {
+                min-width: 0;
+                width: 100%;
+                padding: 0.85rem 0.65rem;
+                font-size: 0.7rem;
+                letter-spacing: 0.1em;
+                white-space: nowrap;
+            }
+
+            .vita-facts-box {
+                padding: 1.25rem 1.35rem;
+            }
+
+            .areas {
+                grid-template-columns: 1fr;
+            }
+
+            .area-card {
+                aspect-ratio: 16 / 10;
+            }
+
+            .area-card__content {
+                padding: 1.5rem;
+            }
+
+            .gallery-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 6px;
+            }
+
+            .contact-links,
+            .vita-actions {
+                flex-direction: column;
+                align-items: stretch;
+            }
+
+            .contact-links {
+                max-width: 320px;
+                margin-left: auto;
+                margin-right: auto;
+            }
+
+            .text-modal__content-area {
+                padding: 1.5rem 1.35rem;
+                font-size: 0.98rem;
+            }
+
+            #modalBody p {
+                text-align: left;
+                hyphens: none;
+            }
+
+            .footer {
+                flex-direction: column;
+                text-align: center;
+                padding: 2rem 1.25rem;
+            }
+
+            .footer__social {
+                justify-content: center;
+            }
+        }
+
+        /* ═══════════════════════════════════════
+           ACCESSIBILITY — REDUCED MOTION
+           ═══════════════════════════════════════ */
+        @media (prefers-reduced-motion: reduce) {
+            *, *::before, *::after {
+                animation-duration: 0.01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: 0.01ms !important;
+                scroll-behavior: auto !important;
+            }
+
+            .reveal,
+            .stagger > * {
+                opacity: 1;
+                transform: none;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <a href="#main-content" class="skip-link">Zum Inhalt springen</a>
+
+    <!-- Fixierter Ochsenblut-Glow -->
+    <div class="glow-bg" aria-hidden="true"></div>
+
+    <!-- ═══════════ NAVIGATION ═══════════ -->
+    <nav class="nav" id="nav" aria-label="Hauptnavigation">
+        <a href="#hero" class="nav__logo">Jacob Hetzner</a>
+        <ul class="nav__links" id="nav-links">
+            <li><a href="#schauspiel">Schauspieler</a></li>
+            <li><a href="#gesang">Sänger</a></li>
+            <li><a href="#kompositionen">Komponist</a></li>
+            <li><a href="#schriftsteller">Autor</a></li>
+            <li><a href="#ueber-mich">Über mich</a></li>
+            <li><a href="#kontakt">Kontakt</a></li>
+            <li><a href="https://www.etalenta.eu/members/profile/jacobd-hetzner" target="_blank" rel="noopener noreferrer">eTalenta</a></li>
+        </ul>
+        <button class="nav__burger" id="burger" aria-label="Menü öffnen" aria-expanded="false" aria-controls="nav-links" type="button">
+            <span></span><span></span><span></span>
+        </button>
+    </nav>
+
+    <!-- ═══════════ SPLIT-HERO ═══════════ -->
+    <header class="hero" id="hero">
+        <div class="hero__inner">
+            <div class="hero__text">
+                <h1 class="hero__name">Jacob<br>Hetzner</h1>
+                <div class="hero__roles">
+                    <p class="hero__roles-primary">Schauspieler &amp; Sänger</p>
+                    <p class="hero__roles-secondary">Komponist &amp; Autor</p>
+                </div>
+                <p class="hero__claim">Leicht, absurd, hart und echt. Gerne alles an einem Abend.</p>
+                <div class="hero__actions">
+                    <a href="#schauspiel" class="btn">Showreel &amp; Vita</a>
+                    <a href="#gesang" class="btn">Stimme</a>
+                </div>
+            </div>
+
+            <div class="hero__media">
+                <div class="hero__portrait-frame">
+                    <img src="portrait.jpg" alt="Jacob Hetzner — Schauspieler und Sänger" fetchpriority="high">
+                    <div class="hero__portrait-vignette" aria-hidden="true"></div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ═══════════ AKTUELL-BEREICH (Theater Aalen 2027) ═══════════ -->
+    <aside class="spotlight-band" aria-label="Aktuelle Produktion">
+        <div class="spotlight-band__inner">
+            <div class="spotlight-band__content">
+                <div class="spotlight-band__badge">
+                    <span class="pulse-dot" aria-hidden="true"></span>
+                    <span>Aktuell · Premiere 27. Februar 2027</span>
+                </div>
+                <h2 class="spotlight-band__title">The Show Must Go On (UA)</h2>
+                <p class="spotlight-band__roles">Paul Prenter &amp; Freddie Mercury</p>
+                <p class="spotlight-band__meta">
+                    Theater der Stadt Aalen (KUBAA) · Eine queer-musikalische Hommage an Freddie Mercury · Regie: Julius Max Ferstl
+                </p>
+            </div>
+            <div class="spotlight-band__action">
+                <a href="https://www.theateraalen.de/projekt/485-the-show-must-go-on-ua" target="_blank" rel="noopener noreferrer" class="btn">
+                    Infos &amp; Tickets ↗
+                </a>
+            </div>
+        </div>
+    </aside>
+
+    <main id="main-content">
+
+    <!-- ═══════════ VIER BEREICHE ═══════════ -->
+    <section class="areas-section" aria-label="Bereiche">
+        <div class="areas stagger" id="areas-cards">
+            <a href="#schauspiel" class="area-card">
+                <div class="area-card__image" style="background-image: url('01_schauspiel_deckkarte.jpg');"></div>
+                <div class="area-card__overlay"></div>
+                <div class="area-card__content">
+                    <h2 class="area-card__title">Schauspieler</h2>
+                    <span class="area-card__link">Showreel &amp; Rollen →</span>
+                </div>
+            </a>
+
+            <a href="#gesang" class="area-card">
+                <div class="area-card__image" style="background-image: url('02_gesang_deckkarte.jpg');"></div>
+                <div class="area-card__overlay"></div>
+                <div class="area-card__content">
+                    <h2 class="area-card__title">Sänger</h2>
+                    <span class="area-card__link">Videos entdecken →</span>
+                </div>
+            </a>
+
+            <a href="#kompositionen" class="area-card">
+                <div class="area-card__image img-komp" style="background-image: url('03_komposition_deckkarte.jpg');"></div>
+                <div class="area-card__overlay"></div>
+                <div class="area-card__content">
+                    <h2 class="area-card__title">Komponist</h2>
+                    <span class="area-card__link">Musik entdecken →</span>
+                </div>
+            </a>
+
+            <a href="#schriftsteller" class="area-card">
+                <div class="area-card__image" style="background-image: url('04_schriftsteller_deckkarte.jpg');"></div>
+                <div class="area-card__overlay"></div>
+                <div class="area-card__content">
+                    <h2 class="area-card__title">Autor</h2>
+                    <span class="area-card__link">Stücke &amp; Texte →</span>
+                </div>
+            </a>
+        </div>
+    </section>
+
+    <!-- ═══════════ SCHAUSPIEL ═══════════ -->
+    <section class="section section--dark" id="schauspiel">
+        <div class="container">
+            <div class="section__header reveal">
+                <p class="section__label">Schauspieler</p>
+                <h2 class="section__title">Showreel &amp; Rollen</h2>
+                <div class="section__divider"></div>
+            </div>
+
+            <!-- Schauspiel-Showreel (YouTube Lite-Embed) -->
+            <article class="showreel-feature reveal">
+                <div class="video-card__embed yt-lite" data-id="dNhed4x_0v0" data-title="Schauspielszene (Showreel) – actorsspace Berlin, 2026" role="button" tabindex="0" aria-label="Schauspielszene (Showreel) – actorsspace Berlin, 2026 abspielen">
+                    <img src="https://i.ytimg.com/vi/dNhed4x_0v0/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/dNhed4x_0v0/hqdefault.jpg';" alt="Vorschaubild: Schauspielszene (Showreel) – actorsspace Berlin, 2026" loading="lazy">
+                    <span class="yt-play" aria-hidden="true"><svg viewBox="0 0 68 48" width="68" height="48"><path d="M66.52 7.74c-.78-2.93-2.49-5.41-5.42-6.19C55.79.13 34 0 34 0S12.21.13 6.9 1.55c-2.93.78-4.63 3.26-5.42 6.19C.06 13.05 0 24 0 24s.06 10.95 1.48 16.26c.78 2.93 2.49 5.41 5.42 6.19C12.21 47.87 34 48 34 48s21.79-.13 27.1-1.55c2.93-.78 4.64-3.26 5.42-6.19C67.94 34.95 68 24 68 24s-.06-10.95-1.48-16.26z" fill="#8f2832"/><path d="M45 24 27 14v20" fill="#fff"/></svg></span>
+                </div>
+                <div class="showreel-feature__info">
+                    <p class="showreel-feature__label">Showreel · Kamera</p>
+                    <h3 class="showreel-feature__title">Schauspielszene (Showreel) – actorsspace Berlin, 2026</h3>
+                    <p class="showreel-feature__meta">Kameraspiel · Deutsch</p>
+                </div>
+            </article>
+
+            <table class="roles-table reveal">
+                <thead>
+                    <tr>
+                        <th>Jahr</th>
+                        <th>Rolle</th>
+                        <th>Produktion</th>
+                        <th>Bühne</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr class="is-featured">
+                        <td class="year"><span class="badge-current">Aktuell</span>2027</td>
+                        <td class="role-name">Paul Prenter &amp; Freddie Mercury</td>
+                        <td class="production">The Show Must Go On (UA)</td>
+                        <td class="venue">Theater der Stadt Aalen</td>
+                    </tr>
+                    <tr>
+                        <td class="year">2026</td>
+                        <td class="role-name">Narziss</td>
+                        <td class="production">Narziss und Goldmund</td>
+                        <td class="venue">Chinatournee (Beijing, Shanghai, Guangzhou)</td>
+                    </tr>
+                    <tr>
+                        <td class="year">2026</td>
+                        <td class="role-name">Anthony</td>
+                        <td class="production">Sweeney Todd</td>
+                        <td class="venue">Mecklenburgisches Staatstheater Schwerin</td>
+                    </tr>
+                    <tr>
+                        <td class="year">2025</td>
+                        <td class="role-name">Bob Cratchit</td>
+                        <td class="production">Die Weihnachtsgeschichte</td>
+                        <td class="venue">Deutschlandtournee</td>
+                    </tr>
+                    <tr>
+                        <td class="year">2025</td>
+                        <td class="role-name">Rexy</td>
+                        <td class="production">Die Legende der Georgia McBride</td>
+                        <td class="venue">Theater Pforzheim</td>
+                    </tr>
+                    <tr>
+                        <td class="year">2025</td>
+                        <td class="role-name">Don John</td>
+                        <td class="production">Viel Lärm um Nichts</td>
+                        <td class="venue">Theater Pforzheim</td>
+                    </tr>
+                    <tr>
+                        <td class="year">2024</td>
+                        <td class="role-name">Tambourmajor</td>
+                        <td class="production">Woyzeck</td>
+                        <td class="venue">Theater Pforzheim</td>
+                    </tr>
+                    <tr>
+                        <td class="year">2024</td>
+                        <td class="role-name">Joachim (Walk-In)</td>
+                        <td class="production">Ku'damm 56</td>
+                        <td class="venue">Deutschlandtournee</td>
+                    </tr>
+                    <tr>
+                        <td class="year">2023</td>
+                        <td class="role-name">Jesus</td>
+                        <td class="production">Jesus Christ Superstar</td>
+                        <td class="venue">Musicalsommer Kufstein</td>
+                    </tr>
+                    <tr>
+                        <td class="year">2023</td>
+                        <td class="role-name">Der Lehrer</td>
+                        <td class="production">Jugend ohne Gott</td>
+                        <td class="venue">Theater Pforzheim</td>
+                    </tr>
+                    <tr>
+                        <td class="year">2022</td>
+                        <td class="role-name">Lord Savage</td>
+                        <td class="production">Jekyll &amp; Hyde</td>
+                        <td class="venue">Deutsches Theater München</td>
+                    </tr>
+                    <tr>
+                        <td class="year">2016</td>
+                        <td class="role-name">Volodja</td>
+                        <td class="production">Liebe Jelena Sergejewna</td>
+                        <td class="venue">Naturtheater Heidenheim</td>
+                    </tr>
+                    <tr>
+                        <td class="year">2015</td>
+                        <td class="role-name">John Proctor</td>
+                        <td class="production">Hexenjagd</td>
+                        <td class="venue">Naturtheater Heidenheim</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <!-- Eckdaten im Kasten über den Vita-Buttons -->
+            <div class="vita-facts-box reveal" aria-labelledby="vita-facts-heading">
+                <h3 class="vita-facts-box__title" id="vita-facts-heading">Eckdaten</h3>
+                <p class="vita-facts">
+                    <strong>Jahrgang 1994</strong><span class="vita-facts__sep" aria-hidden="true">·</span>184 cm (M)<span class="vita-facts__sep" aria-hidden="true">·</span>Berlin<span class="vita-facts__sep" aria-hidden="true">·</span>B.A. Musical, M.A. Schauspiel (Theaterakademie August Everding)<span class="vita-facts__sep" aria-hidden="true">·</span>Baritenor (G–c2 / a3 im Rockfalsett)<span class="vita-facts__sep" aria-hidden="true">·</span>Klavier, Altsaxophon, Saxaflute
+                </p>
+            </div>
+
+            <!-- Vita-PDF-Download & eTalenta:
+                 Einfach deine PDF-Datei als "vita.pdf" ins Hauptverzeichnis von GitHub hochladen. -->
+            <div class="vita-actions reveal">
+                <a href="vita.pdf" download="Vita_Jacob_Hetzner.pdf" class="btn btn--primary">
+                    Vita als PDF herunterladen ↓
+                </a>
+                <a href="https://www.etalenta.eu/members/profile/jacobd-hetzner" target="_blank" rel="noopener noreferrer" class="btn">
+                    Profil auf eTalenta ↗
+                </a>
+            </div>
+
+            <!-- Bühnenfoto-Galerie (4:5) -->
+            <div class="gallery-grid reveal">
+                <button type="button" class="gallery-grid__item" data-index="0" aria-label="Bühnenfoto vergrößern: Jesus in Jesus Christ Superstar">
+                    <img src="buehnenfoto_1_jesus_jesus_christ_superstar.jpg" alt="Jacob Hetzner als Jesus in Jesus Christ Superstar" loading="lazy">
+                    <span class="gallery-grid__caption">
+                        <span class="gallery-grid__role">Jesus</span>
+                        <span class="gallery-grid__play">Jesus Christ Superstar</span>
+                    </span>
+                </button>
+                <button type="button" class="gallery-grid__item" data-index="1" aria-label="Bühnenfoto vergrößern: Volodja in Liebe Jelena Sergejewna">
+                    <img src="buehnenfoto_2_volodja_liebe_jelena_sergejewna.jpg" alt="Jacob Hetzner als Volodja in Liebe Jelena Sergejewna" loading="lazy" style="object-position: center 15%;">
+                    <span class="gallery-grid__caption">
+                        <span class="gallery-grid__role">Volodja</span>
+                        <span class="gallery-grid__play">Liebe Jelena Sergejewna</span>
+                    </span>
+                </button>
+                <button type="button" class="gallery-grid__item" data-index="2" aria-label="Bühnenfoto vergrößern: Rexy in Die Legende der Georgia McBride">
+                    <img src="buehnenfoto_3_rexy_die_legende_von_georgia_mcbride.jpg" alt="Jacob Hetzner als Rexy in Die Legende der Georgia McBride" loading="lazy">
+                    <span class="gallery-grid__caption">
+                        <span class="gallery-grid__role">Rexy</span>
+                        <span class="gallery-grid__play">Die Legende der Georgia McBride</span>
+                    </span>
+                </button>
+                <button type="button" class="gallery-grid__item" data-index="3" aria-label="Bühnenfoto vergrößern: Der Lehrer in Jugend ohne Gott">
+                    <img src="buehnenfoto_4__der_lehrer_jugend_ohne_gott.jpg" alt="Jacob Hetzner als Der Lehrer in Jugend ohne Gott" loading="lazy">
+                    <span class="gallery-grid__caption">
+                        <span class="gallery-grid__role">Der Lehrer</span>
+                        <span class="gallery-grid__play">Jugend ohne Gott</span>
+                    </span>
+                </button>
+                <button type="button" class="gallery-grid__item" data-index="4" aria-label="Bühnenfoto vergrößern: Don John in Viel Lärm um Nichts">
+                    <img src="buehnenfoto_5_don_john_viel_laerm_um_nichts.jpg" alt="Jacob Hetzner als Don John in Viel Lärm um Nichts" loading="lazy">
+                    <span class="gallery-grid__caption">
+                        <span class="gallery-grid__role">Don John</span>
+                        <span class="gallery-grid__play">Viel Lärm um Nichts</span>
+                    </span>
+                </button>
+                <button type="button" class="gallery-grid__item" data-index="5" aria-label="Bühnenfoto vergrößern: John Proctor in Hexenjagd">
+                    <img src="buehnenfoto_6_john_proctor_hexejagd.jpg" alt="Jacob Hetzner als John Proctor in Hexenjagd" loading="lazy">
+                    <span class="gallery-grid__caption">
+                        <span class="gallery-grid__role">John Proctor</span>
+                        <span class="gallery-grid__play">Hexenjagd</span>
+                    </span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════ GESANG ═══════════ -->
+    <section class="section" id="gesang">
+        <div class="container">
+            <div class="section__header reveal">
+                <p class="section__label">Sänger</p>
+                <h2 class="section__title">Stimme &amp; Performance</h2>
+                <div class="section__divider"></div>
+            </div>
+
+            <!-- YouTube Video Grid — Lite Embed (youtube-nocookie.com) -->
+            <div class="video-grid reveal">
+                <article class="video-card">
+                    <div class="video-card__embed yt-lite" data-id="TfrWai3r5rw" data-title="Gesangs-Reel — Auditiontape-MashUp" role="button" tabindex="0" aria-label="Gesangs-Reel abspielen">
+                        <img src="https://i.ytimg.com/vi/TfrWai3r5rw/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/TfrWai3r5rw/hqdefault.jpg';" alt="Vorschaubild: Gesangs-Reel" loading="lazy">
+                        <span class="yt-play" aria-hidden="true"><svg viewBox="0 0 68 48" width="68" height="48"><path d="M66.52 7.74c-.78-2.93-2.49-5.41-5.42-6.19C55.79.13 34 0 34 0S12.21.13 6.9 1.55c-2.93.78-4.63 3.26-5.42 6.19C.06 13.05 0 24 0 24s.06 10.95 1.48 16.26c.78 2.93 2.49 5.41 5.42 6.19C12.21 47.87 34 48 34 48s21.79-.13 27.1-1.55c2.93-.78 4.64-3.26 5.42-6.19C67.94 34.95 68 24 68 24s-.06-10.95-1.48-16.26z" fill="#8f2832"/><path d="M45 24 27 14v20" fill="#fff"/></svg></span>
+                    </div>
+                    <div class="video-card__info">
+                        <h3 class="video-card__title">Gesangs-Reel</h3>
+                        <p class="video-card__meta">Auditiontape-MashUp · Musical &amp; Rock</p>
+                    </div>
+                </article>
+
+                <article class="video-card">
+                    <div class="video-card__embed yt-lite" data-id="5MkMnNTOyHg" data-title="Liebe süße Rache — aus dem Musical FJEUR" role="button" tabindex="0" aria-label="Liebe süße Rache abspielen">
+                        <img src="https://i.ytimg.com/vi/5MkMnNTOyHg/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/5MkMnNTOyHg/hqdefault.jpg';" alt="Vorschaubild: Liebe süße Rache" loading="lazy">
+                        <span class="yt-play" aria-hidden="true"><svg viewBox="0 0 68 48" width="68" height="48"><path d="M66.52 7.74c-.78-2.93-2.49-5.41-5.42-6.19C55.79.13 34 0 34 0S12.21.13 6.9 1.55c-2.93.78-4.63 3.26-5.42 6.19C.06 13.05 0 24 0 24s.06 10.95 1.48 16.26c.78 2.93 2.49 5.41 5.42 6.19C12.21 47.87 34 48 34 48s21.79-.13 27.1-1.55c2.93-.78 4.64-3.26 5.42-6.19C67.94 34.95 68 24 68 24s-.06-10.95-1.48-16.26z" fill="#8f2832"/><path d="M45 24 27 14v20" fill="#fff"/></svg></span>
+                    </div>
+                    <div class="video-card__info">
+                        <h3 class="video-card__title">Liebe süße Rache</h3>
+                        <p class="video-card__meta">Aus dem Musical FJEUR · Musik: Jacob Hetzner · Text: Alexander Sichel</p>
+                    </div>
+                </article>
+
+                <article class="video-card">
+                    <div class="video-card__embed yt-lite" data-id="kl-XQuAuQ_U" data-title="Einsamkeit — Live Performance" role="button" tabindex="0" aria-label="Einsamkeit abspielen">
+                        <img src="https://i.ytimg.com/vi/kl-XQuAuQ_U/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/kl-XQuAuQ_U/hqdefault.jpg';" alt="Vorschaubild: Einsamkeit" loading="lazy">
+                        <span class="yt-play" aria-hidden="true"><svg viewBox="0 0 68 48" width="68" height="48"><path d="M66.52 7.74c-.78-2.93-2.49-5.41-5.42-6.19C55.79.13 34 0 34 0S12.21.13 6.9 1.55c-2.93.78-4.63 3.26-5.42 6.19C.06 13.05 0 24 0 24s.06 10.95 1.48 16.26c.78 2.93 2.49 5.41 5.42 6.19C12.21 47.87 34 48 34 48s21.79-.13 27.1-1.55c2.93-.78 4.64-3.26 5.42-6.19C67.94 34.95 68 24 68 24s-.06-10.95-1.48-16.26z" fill="#8f2832"/><path d="M45 24 27 14v20" fill="#fff"/></svg></span>
+                    </div>
+                    <div class="video-card__info">
+                        <h3 class="video-card__title">Einsamkeit</h3>
+                        <p class="video-card__meta">Live Performance</p>
+                    </div>
+                </article>
+
+                <article class="video-card">
+                    <div class="video-card__embed yt-lite" data-id="HPsZ13VWsIY" data-title="Dieses Lied — Eigene Komposition" role="button" tabindex="0" aria-label="Dieses Lied abspielen">
+                        <img src="https://i.ytimg.com/vi/HPsZ13VWsIY/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/HPsZ13VWsIY/hqdefault.jpg';" alt="Vorschaubild: Dieses Lied" loading="lazy">
+                        <span class="yt-play" aria-hidden="true"><svg viewBox="0 0 68 48" width="68" height="48"><path d="M66.52 7.74c-.78-2.93-2.49-5.41-5.42-6.19C55.79.13 34 0 34 0S12.21.13 6.9 1.55c-2.93.78-4.63 3.26-5.42 6.19C.06 13.05 0 24 0 24s.06 10.95 1.48 16.26c.78 2.93 2.49 5.41 5.42 6.19C12.21 47.87 34 48 34 48s21.79-.13 27.1-1.55c2.93-.78 4.64-3.26 5.42-6.19C67.94 34.95 68 24 68 24s-.06-10.95-1.48-16.26z" fill="#8f2832"/><path d="M45 24 27 14v20" fill="#fff"/></svg></span>
+                    </div>
+                    <div class="video-card__info">
+                        <h3 class="video-card__title">Dieses Lied</h3>
+                        <p class="video-card__meta">Eigene Komposition · Gesang &amp; Klavier</p>
+                    </div>
+                </article>
+            </div>
+
+            <!-- Gethsemane als SoundCloud-Embed -->
+            <div class="comp-group reveal">
+                <h3 class="comp-category">Studio-Aufnahme · Musical</h3>
+                <div class="sc-fake" data-url="https%3A//soundcloud.com/jacob-hetzner/gethsemane-jesus-christ" data-title="Gethsemane aus Jesus Christ Superstar" role="button" tabindex="0" aria-label="Gethsemane über SoundCloud laden und abspielen">
+                    <div class="sc-fake__play" aria-hidden="true">
+                        <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                    </div>
+                    <div class="sc-fake__info">
+                        <div class="sc-fake__title">Gethsemane (aus <em>Jesus Christ Superstar</em>)</div>
+                        <div class="sc-fake__meta">Recording 2023 · Mit Klick über SoundCloud laden</div>
+                        <div class="sc-fake__waveform" aria-hidden="true"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════ KOMPOSITIONEN ═══════════ -->
+    <section class="section section--accent" id="kompositionen">
+        <div class="container">
+            <div class="section__header reveal">
+                <p class="section__label">Komponist</p>
+                <h2 class="section__title">Eigene Musik</h2>
+                <div class="section__divider"></div>
+                <p class="section__intro">
+                    Kompositionen zwischen Chanson, Musical, Orchester und Metal. Partituren und Klavierauszüge auf Anfrage.
+                </p>
+            </div>
+
+            <!-- Aktuelles Release -->
+            <div class="release-feature reveal">
+                <div>
+                    <p class="release-feature__eyebrow">Aktuelles Release · Dezember 2026</p>
+                    <h3 class="release-feature__title">Weihnachten in Berlin</h3>
+                    <p class="release-feature__desc">
+                        Aktuelle Single — auf Spotify und allen gängigen Streaming-Plattformen.
+                    </p>
+                </div>
+                <a href="https://open.spotify.com/intl-de/artist/5lTLjh8caLMWQN9GZvQG9k" target="_blank" rel="noopener noreferrer" class="btn btn--primary">
+                    Auf Spotify hören ↗
+                </a>
+            </div>
+
+            <!-- Lokale MP3s im Ordner audio/ spielen direkt ab; fehlt eine Datei, greift automatisch SoundCloud -->
+            <div class="comp-group reveal">
+                <h3 class="comp-category">Chanson &amp; Musical</h3>
+                <div class="audio-grid">
+                    <div class="audio-track" data-src="audio/doch-heimlich-duersten-wir.mp3" data-sc-url="https%3A//soundcloud.com/jacob-hetzner/doch-heimlich-duersten-wir" data-title="Doch heimlich dürsten wir">
+                        <button class="audio-track__btn" type="button" aria-label="Doch heimlich dürsten wir abspielen">
+                            <svg class="icon-play" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                            <svg class="icon-pause" viewBox="0 0 24 24" hidden><path d="M6 5h4v14H6zm8 0h4v14h-4z"/></svg>
+                        </button>
+                        <div class="audio-track__body">
+                            <div class="audio-track__top">
+                                <span class="audio-track__title">Doch heimlich dürsten wir</span>
+                                <span class="audio-track__time">Abspielen</span>
+                            </div>
+                            <p class="audio-track__meta">Komposition &amp; Gesang</p>
+                            <div class="audio-track__progress" role="slider" aria-label="Wiedergabeposition" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" tabindex="0">
+                                <div class="audio-track__fill"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="audio-track" data-src="audio/in-meine-welt.mp3" data-sc-url="https%3A//soundcloud.com/jacob-hetzner/in-meine-welt-2" data-title="In meine Welt">
+                        <button class="audio-track__btn" type="button" aria-label="In meine Welt abspielen">
+                            <svg class="icon-play" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                            <svg class="icon-pause" viewBox="0 0 24 24" hidden><path d="M6 5h4v14H6zm8 0h4v14h-4z"/></svg>
+                        </button>
+                        <div class="audio-track__body">
+                            <div class="audio-track__top">
+                                <span class="audio-track__title">In meine Welt</span>
+                                <span class="audio-track__time">Abspielen</span>
+                            </div>
+                            <p class="audio-track__meta">Komposition &amp; Gesang</p>
+                            <div class="audio-track__progress" role="slider" aria-label="Wiedergabeposition" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" tabindex="0">
+                                <div class="audio-track__fill"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="comp-group reveal">
+                <h3 class="comp-category">Orchestral &amp; Instrumental</h3>
+                <div class="audio-grid">
+                    <div class="audio-track" data-src="audio/un-tango-de-anhelo.mp3" data-sc-url="https%3A//soundcloud.com/jacob-hetzner/un-tango-de-anhelo-1" data-title="Un Tango de Anhelo">
+                        <button class="audio-track__btn" type="button" aria-label="Un Tango de Anhelo abspielen">
+                            <svg class="icon-play" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                            <svg class="icon-pause" viewBox="0 0 24 24" hidden><path d="M6 5h4v14H6zm8 0h4v14h-4z"/></svg>
+                        </button>
+                        <div class="audio-track__body">
+                            <div class="audio-track__top">
+                                <span class="audio-track__title">Un Tango de Anhelo</span>
+                                <span class="audio-track__time">Abspielen</span>
+                            </div>
+                            <p class="audio-track__meta">Tango · Instrumental</p>
+                            <div class="audio-track__progress" role="slider" aria-label="Wiedergabeposition" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" tabindex="0">
+                                <div class="audio-track__fill"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="audio-track" data-src="audio/healing.mp3" data-sc-url="https%3A//soundcloud.com/jacob-hetzner/healing" data-title="Healing">
+                        <button class="audio-track__btn" type="button" aria-label="Healing abspielen">
+                            <svg class="icon-play" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                            <svg class="icon-pause" viewBox="0 0 24 24" hidden><path d="M6 5h4v14H6zm8 0h4v14h-4z"/></svg>
+                        </button>
+                        <div class="audio-track__body">
+                            <div class="audio-track__top">
+                                <span class="audio-track__title">Healing</span>
+                                <span class="audio-track__time">Abspielen</span>
+                            </div>
+                            <p class="audio-track__meta">Filmmusik · Arrangement</p>
+                            <div class="audio-track__progress" role="slider" aria-label="Wiedergabeposition" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" tabindex="0">
+                                <div class="audio-track__fill"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="comp-group reveal">
+                <h3 class="comp-category">Metal</h3>
+                <div class="audio-grid">
+                    <div class="audio-track" data-src="audio/king-of-democracy.mp3" data-sc-url="https%3A//soundcloud.com/jacob-hetzner/king-of-democracy" data-title="King of Democracy">
+                        <button class="audio-track__btn" type="button" aria-label="King of Democracy abspielen">
+                            <svg class="icon-play" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                            <svg class="icon-pause" viewBox="0 0 24 24" hidden><path d="M6 5h4v14H6zm8 0h4v14h-4z"/></svg>
+                        </button>
+                        <div class="audio-track__body">
+                            <div class="audio-track__top">
+                                <span class="audio-track__title">King of Democracy</span>
+                                <span class="audio-track__time">Abspielen</span>
+                            </div>
+                            <p class="audio-track__meta">Metal · Eigenkomposition</p>
+                            <div class="audio-track__progress" role="slider" aria-label="Wiedergabeposition" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" tabindex="0">
+                                <div class="audio-track__fill"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="audio-track" data-src="audio/virtue-for-sale.mp3" data-sc-url="https%3A//soundcloud.com/jacob-hetzner/virtue-for-sale" data-title="Virtue for Sale">
+                        <button class="audio-track__btn" type="button" aria-label="Virtue for Sale abspielen">
+                            <svg class="icon-play" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                            <svg class="icon-pause" viewBox="0 0 24 24" hidden><path d="M6 5h4v14H6zm8 0h4v14h-4z"/></svg>
+                        </button>
+                        <div class="audio-track__body">
+                            <div class="audio-track__top">
+                                <span class="audio-track__title">Virtue for Sale</span>
+                                <span class="audio-track__time">Abspielen</span>
+                            </div>
+                            <p class="audio-track__meta">Metal · Eigenkomposition</p>
+                            <div class="audio-track__progress" role="slider" aria-label="Wiedergabeposition" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" tabindex="0">
+                                <div class="audio-track__fill"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════ AUTOR ═══════════ -->
+    <section class="section" id="schriftsteller">
+        <div class="container">
+            <div class="section__header reveal">
+                <p class="section__label">Autor</p>
+                <h2 class="section__title">Stücke &amp; Texte</h2>
+                <div class="section__divider"></div>
+            </div>
+
+            <div class="comp-group reveal" style="margin-top: 0;">
+                <h3 class="comp-category">Theater &amp; Musical</h3>
+                <div class="reading-grid reading-grid--three">
+                    <a class="reading-card" href="https://kaiserverlag.at/stueck/gold-und-pech-frau-holle-dreht-die-jahresuhr/" target="_blank" rel="noopener noreferrer">
+                        <div>
+                            <span class="reading-card__tag">Familienmusical · Kaiser Verlag</span>
+                            <h4 class="reading-card__title">Gold und Pech – Frau Holle dreht die Jahresuhr</h4>
+                            <p class="reading-card__credit">Buch &amp; Text: Markus Löchner &amp; Swantje Willems · Komposition: Jacob Hetzner</p>
+                            <p class="reading-card__desc">
+                                Familienmusical für alle ab 5 Jahren (3D / 1H, Simultanbühne, frei zur Uraufführung). Vertreten durch den Österreichischen Bühnenverlag Kaiser &amp; Co.
+                            </p>
+                        </div>
+                        <span class="reading-card__link">Beim Kaiser Verlag ansehen ↗</span>
+                    </a>
+
+                    <a class="reading-card" href="mailto:kontakt@jacobhetzner.de?subject=Anfrage%20FJEUR%20%E2%80%94%20Expos%C3%A9%20%26%20Material">
+                        <div>
+                            <span class="reading-card__tag">Musical · 2 Akte</span>
+                            <h4 class="reading-card__title">FJEUR</h4>
+                            <p class="reading-card__credit">Buch &amp; Musik: Jacob Hetzner · Liedtexte: Alexander Sichel</p>
+                            <p class="reading-card__desc">
+                                Abendfüllendes Musical über Rache, Liebe und den Preis, den man für beides bezahlt. Wie lange muss man sich selbst als Opfer begreifen, bis man selbst zum Täter wird? – Exposé, Klavierauszug und Demos für Bühnen und Verlage auf Anfrage.
+                            </p>
+                        </div>
+                        <span class="reading-card__link">Exposé &amp; Material anfragen →</span>
+                    </a>
+
+                    <a class="reading-card" href="mailto:kontakt@jacobhetzner.de?subject=Anfrage%20Theaterst%C3%BCck%20Metatron">
+                        <div>
+                            <span class="reading-card__tag">Theaterstück</span>
+                            <h4 class="reading-card__title">Metatron</h4>
+                            <p class="reading-card__credit">Text: Jacob Hetzner</p>
+                            <p class="reading-card__desc">
+                                Eigenständiges Bühnenwerk in Entwicklung. Weitere Informationen und Leseexemplar für Dramaturgien, Regie und Verlage gerne auf persönliche Anfrage.
+                            </p>
+                        </div>
+                        <span class="reading-card__link">Informationen anfragen →</span>
+                    </a>
+                </div>
+            </div>
+
+            <div class="comp-group reveal">
+                <h3 class="comp-category">Lovecraft'sche Horrornovellen</h3>
+                <div class="reading-grid">
+                    <button type="button" class="reading-card" data-text-path="leseproben/dunklerufe.txt" data-text-title="Dunkle Rufe">
+                        <div>
+                            <span class="reading-card__tag">Horrornovelle · Leseprobe</span>
+                            <h4 class="reading-card__title">Dunkle Rufe</h4>
+                            <p class="reading-card__desc">
+                                An Bord der „Cassiopeia“ vernimmt Matrose Janszoon ein uraltes Raunen aus den Untiefen des Meeres — und stößt im Bauch des Schiffs auf die geheimnisvollen Kisten eines Grafen.
+                            </p>
+                        </div>
+                        <span class="reading-card__link">Leseprobe öffnen →</span>
+                    </button>
+
+                    <button type="button" class="reading-card" data-text-path="leseproben/dasliedderdonacarmen.txt" data-text-title="Das Lied der Dona Carmen">
+                        <div>
+                            <span class="reading-card__tag">Horrornovelle · Leseprobe</span>
+                            <h4 class="reading-card__title">Das Lied der Dona Carmen</h4>
+                            <p class="reading-card__desc">
+                                Eine atmosphärisch dichte Erzählung einer Liebschaft zweier Frauen im New York Mitte des 18. Jahrhunderts.
+                            </p>
+                        </div>
+                        <span class="reading-card__link">Leseprobe öffnen →</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════ ÜBER MICH ═══════════ -->
+    <section class="section section--dark" id="ueber-mich">
+        <div class="container">
+            <div class="section__header reveal">
+                <p class="section__label">Über mich</p>
+                <h2 class="section__title">Der Mensch hinter der Kunst</h2>
+                <div class="section__divider"></div>
+            </div>
+
+            <div class="about-layout">
+                <div class="about-media reveal">
+                    <img src="portrait2.jpg" alt="Jacob Hetzner — Portrait" loading="lazy">
+                    <div class="about-media__vignette" aria-hidden="true"></div>
+                </div>
+
+                <div class="about-text reveal">
+                    <blockquote class="about-quote">
+                        „Es gibt nichts Gutes, außer man tut es. Auch kommt das Böse durch der Tat Öse in die Welt. Und wer denkt, er wäre gut, weiß jetzt schon, dass er Böses tut.“
+                    </blockquote>
+
+                    <p>
+                        Aufgewachsen in Dillingen an der Donau. Ausgebildet an der Bayerischen Theaterakademie August Everding in München. Zu Hause irgendwo zwischen Schauspiel, Musiktheater und Kamera – meistens als Bariton in Partien, die sonst Tenöre singen.
+                    </p>
+
+                    <p>
+                        Mich interessieren figurengetriebene Geschichten mit fragwürdigen und ambivalenten Charakteren. Ein guter Abend darf leicht, komisch und absurd sein – und zwei Minuten später wehtun. Beim Komponieren zieht mich das Große und Wilde an: Orchester, fette E-Gitarren, krumme Takte und schräge Harmonien.
+                    </p>
+
+                    <p>
+                        Doch bei all dem möchte ich nicht das Wichtigste vergessen: die Unterhaltung! Denn ohne sie wird das Berühren schwer und damit auch das Philosophieren hinterher.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════ KONTAKT ═══════════ -->
+    <section class="contact-section" id="kontakt">
+        <div class="container--narrow">
+            <h2 class="contact__title reveal">Zusammenarbeit</h2>
+            <p class="contact__subtitle reveal">
+                Für Besetzungs-, Kompositions- oder Projektanfragen erreichst du mich direkt per E-Mail.
+            </p>
+
+            <div class="contact-links reveal">
+                <a href="mailto:kontakt@jacobhetzner.de" class="btn btn--primary">
+                    E-Mail schreiben
+                </a>
+                <button type="button" class="btn" id="copyEmailBtn" data-email="kontakt@jacobhetzner.de">
+                    kontakt@jacobhetzner.de kopieren
+                </button>
+            </div>
+        </div>
+    </section>
+
+    </main>
+
+    <!-- ═══════════ FOOTER ═══════════ -->
+    <footer class="footer">
+        <span>&copy; <span id="copyrightYear">2027</span> Jacob Hetzner</span>
+        <div class="footer__social">
+            <a href="https://www.etalenta.eu/members/profile/jacobd-hetzner" target="_blank" rel="noopener noreferrer">eTalenta</a>
+            <a href="https://www.instagram.com/jacobhetzner/" target="_blank" rel="noopener noreferrer">Instagram</a>
+            <a href="https://www.youtube.com/@jacobhetzner" target="_blank" rel="noopener noreferrer">YouTube</a>
+            <a href="https://open.spotify.com/intl-de/artist/5lTLjh8caLMWQN9GZvQG9k" target="_blank" rel="noopener noreferrer">Spotify</a>
+            <a href="https://soundcloud.com/jacob-hetzner" target="_blank" rel="noopener noreferrer">SoundCloud</a>
+            <a href="datenschutz.html">Datenschutz</a>
+            <a href="impressum.html">Impressum</a>
+        </div>
+    </footer>
+
+    <!-- ═══════════ LESEPROBEN-MODAL ═══════════ -->
+    <div class="text-modal" id="textModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <div class="text-modal__box">
+            <button type="button" class="text-modal__close" id="closeTextModalBtn" aria-label="Leseprobe schließen">&times;</button>
+            <div class="text-modal__header">
+                <p class="text-modal__eyebrow">Leseprobe</p>
+                <h3 class="text-modal__title" id="modalTitle">Titel</h3>
+            </div>
+            <div class="text-modal__content-area" id="modalScrollArea">
+                <div id="modalBody">Lade Text…</div>
+                <div class="text-modal__fade" id="modalFade"></div>
+            </div>
+            <div class="text-modal__footer">
+                <p>Interesse am vollständigen Text oder einer Lesung?</p>
+                <a href="mailto:kontakt@jacobhetzner.de" class="btn btn--primary">Anfrage senden</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ═══════════ BILDER-LIGHTBOX ═══════════ -->
+    <div class="image-modal" id="imageModal" role="dialog" aria-modal="true" aria-label="Bühnenfoto-Ansicht">
+        <button type="button" class="image-modal__close" id="closeImageModalBtn" aria-label="Ansicht schließen">&times;</button>
+        <button type="button" class="image-modal__nav image-modal__nav--prev" id="prevImageBtn" aria-label="Vorheriges Bild">&#8249;</button>
+        <img class="image-modal__img" id="modalImage" src="" alt="">
+        <button type="button" class="image-modal__nav image-modal__nav--next" id="nextImageBtn" aria-label="Nächstes Bild">&#8250;</button>
+        <div class="image-modal__meta">
+            <div class="image-modal__caption" id="modalCaption"></div>
+            <div class="image-modal__counter" id="modalCounter"></div>
+        </div>
+    </div>
+
+    <!-- ═══════════ JAVASCRIPT ═══════════ -->
+    <script>
+        (function () {
+            'use strict';
+
+            // ─── Copyright-Jahr ───────────────────
+            const yearEl = document.getElementById('copyrightYear');
+            if (yearEl) {
+                yearEl.textContent = String(Math.max(2026, new Date().getFullYear()));
+            }
+
+            // ─── Navigation Scroll Effect & Scroll-Spy ─
+            const nav = document.getElementById('nav');
+            const sectionLinks = Array.from(document.querySelectorAll('.nav__links a[href^="#"]'));
+            const observedSections = sectionLinks
+                .map(link => document.querySelector(link.getAttribute('href')))
+                .filter(Boolean);
+
+            const updateNavAndSpy = () => {
+                const y = window.scrollY;
+                nav.classList.toggle('scrolled', y > 40);
+
+                if (!observedSections.length) return;
+                const probeY = y + Math.min(window.innerHeight * 0.32, 260);
+                const nearBottom = (window.innerHeight + y) >= (document.documentElement.scrollHeight - 40);
+
+                let activeId = '';
+                if (nearBottom) {
+                    activeId = '#' + observedSections[observedSections.length - 1].id;
+                } else if (probeY >= observedSections[0].offsetTop) {
+                    for (let i = 0; i < observedSections.length; i++) {
+                        if (probeY >= observedSections[i].offsetTop) {
+                            activeId = '#' + observedSections[i].id;
+                        }
+                    }
+                }
+
+                sectionLinks.forEach(link => {
+                    link.classList.toggle('is-active', link.getAttribute('href') === activeId);
+                });
+            };
+
+            let scrollTicking = false;
+            window.addEventListener('scroll', () => {
+                if (!scrollTicking) {
+                    scrollTicking = true;
+                    window.requestAnimationFrame(() => {
+                        updateNavAndSpy();
+                        scrollTicking = false;
+                    });
+                }
+            }, { passive: true });
+            window.addEventListener('resize', updateNavAndSpy, { passive: true });
+            updateNavAndSpy();
+
+            // ─── Scroll Reveal ────────────────────
+            const revealElements = document.querySelectorAll('.reveal, .stagger');
+            if ('IntersectionObserver' in window) {
+                const revealObserver = new IntersectionObserver((entries) => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting) {
+                            entry.target.classList.add('visible');
+                            revealObserver.unobserve(entry.target);
+                        }
+                    });
+                }, {
+                    threshold: 0.08,
+                    rootMargin: '0px 0px -40px 0px'
+                });
+                revealElements.forEach(el => revealObserver.observe(el));
+            } else {
+                revealElements.forEach(el => el.classList.add('visible'));
+            }
+
+            // ─── Mobile Menu Logik ────────────────
+            const burger = document.getElementById('burger');
+            const navLinks = document.getElementById('nav-links');
+
+            const setMenuState = (open) => {
+                navLinks.classList.toggle('active', open);
+                burger.classList.toggle('active', open);
+                burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+                burger.setAttribute('aria-label', open ? 'Menü schließen' : 'Menü öffnen');
+                document.body.style.overflow = open ? 'hidden' : '';
+            };
+
+            burger.addEventListener('click', () => {
+                setMenuState(!navLinks.classList.contains('active'));
+            });
+
+            navLinks.querySelectorAll('a[href^="#"]').forEach(item => {
+                item.addEventListener('click', (e) => {
+                    const href = item.getAttribute('href');
+                    const target = document.querySelector(href);
+                    if (!target) return;
+                    e.preventDefault();
+                    setMenuState(false);
+                    setTimeout(() => {
+                        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                    }, 40);
+                });
+            });
+
+            // ─── YouTube Lite-Embed (youtube-nocookie.com) ─
+            const loadYouTube = (el) => {
+                const id = el.dataset.id;
+                const title = el.dataset.title || 'YouTube Video';
+                if (!id) return;
+
+                const iframe = document.createElement('iframe');
+                iframe.setAttribute('width', '100%');
+                iframe.setAttribute('height', '100%');
+                iframe.setAttribute('src', `https://www.youtube-nocookie.com/embed/${encodeURIComponent(id)}?autoplay=1&rel=0`);
+                iframe.setAttribute('title', title);
+                iframe.setAttribute('allow', 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share');
+                iframe.setAttribute('allowfullscreen', '');
+                el.innerHTML = '';
+                el.appendChild(iframe);
+            };
+
+            document.querySelectorAll('.yt-lite').forEach(el => {
+                el.addEventListener('click', () => loadYouTube(el));
+                el.addEventListener('keydown', (e) => {
+                    if (e.key === 'Enter' || e.key === ' ') {
+                        e.preventDefault();
+                        loadYouTube(el);
+                    }
+                });
+            });
+
+            // ─── SoundCloud Embed Helper ──
+            const mountSoundCloud = (container, url, title) => {
+                const iframe = document.createElement('iframe');
+                iframe.setAttribute('width', '100%');
+                iframe.setAttribute('height', '166');
+                iframe.setAttribute('scrolling', 'no');
+                iframe.setAttribute('frameborder', 'no');
+                iframe.setAttribute('allow', 'autoplay');
+                iframe.setAttribute('src', `https://w.soundcloud.com/player/?url=${url}&color=%236b1c23&auto_play=true&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false`);
+                iframe.setAttribute('title', title || 'SoundCloud Track');
+
+                container.innerHTML = '';
+                container.classList.add('is-embed');
+                container.style.border = 'none';
+                container.style.background = 'transparent';
+                container.style.padding = '0';
+                container.appendChild(iframe);
+            };
+
+            document.querySelectorAll('.sc-fake').forEach(el => {
+                const trigger = () => {
+                    if (el.dataset.url) {
+                        mountSoundCloud(el, el.dataset.url, el.dataset.title);
+                    }
+                };
+                el.addEventListener('click', trigger);
+                el.addEventListener('keydown', (e) => {
+                    if (e.key === 'Enter' || e.key === ' ') {
+                        e.preventDefault();
+                        trigger();
+                    }
+                });
+            });
+
+            // ─── Nativer HTML5-Audio-Player (mit SoundCloud-Fallback) ─
+            const formatTime = (sec) => {
+                if (!Number.isFinite(sec) || sec < 0) return '0:00';
+                const m = Math.floor(sec / 60);
+                const s = Math.floor(sec % 60);
+                return `${m}:${s < 10 ? '0' : ''}${s}`;
+            };
+
+            let activeTrack = null;
+            const audioTracks = Array.from(document.querySelectorAll('.audio-track'));
+
+            const stopTrack = (track) => {
+                if (!track || !track._audio) return;
+                track._audio.pause();
+                track.classList.remove('is-playing');
+                const playIcon = track.querySelector('.icon-play');
+                const pauseIcon = track.querySelector('.icon-pause');
+                if (playIcon) playIcon.hidden = false;
+                if (pauseIcon) pauseIcon.hidden = true;
+            };
+
+            audioTracks.forEach(track => {
+                const btn = track.querySelector('.audio-track__btn');
+                const playIcon = track.querySelector('.icon-play');
+                const pauseIcon = track.querySelector('.icon-pause');
+                const timeEl = track.querySelector('.audio-track__time');
+                const progressBar = track.querySelector('.audio-track__progress');
+                const fillEl = track.querySelector('.audio-track__fill');
+                const src = track.dataset.src;
+                const scUrl = track.dataset.scUrl;
+                const title = track.dataset.title || 'Audio';
+
+                const initAudio = () => {
+                    if (track._audio) return track._audio;
+                    const audio = new Audio();
+                    audio.preload = 'none';
+                    audio.src = src;
+
+                    audio.addEventListener('loadedmetadata', () => {
+                        timeEl.textContent = `0:00 / ${formatTime(audio.duration)}`;
+                    });
+
+                    audio.addEventListener('timeupdate', () => {
+                        if (!audio.duration) return;
+                        const pct = (audio.currentTime / audio.duration) * 100;
+                        fillEl.style.width = `${pct}%`;
+                        progressBar.setAttribute('aria-valuenow', String(Math.round(pct)));
+                        timeEl.textContent = `${formatTime(audio.currentTime)} / ${formatTime(audio.duration)}`;
+                    });
+
+                    audio.addEventListener('ended', () => {
+                        stopTrack(track);
+                        fillEl.style.width = '0%';
+                        if (activeTrack === track) activeTrack = null;
+                    });
+
+                    audio.addEventListener('error', () => {
+                        if (scUrl) {
+                            mountSoundCloud(track, scUrl, title);
+                        } else {
+                            timeEl.textContent = 'Bald verfügbar';
+                        }
+                    });
+
+                    track._audio = audio;
+                    return audio;
+                };
+
+                btn.addEventListener('click', () => {
+                    const audio = initAudio();
+                    if (activeTrack && activeTrack !== track) {
+                        stopTrack(activeTrack);
+                    }
+                    if (audio.paused) {
+                        const playPromise = audio.play();
+                        if (playPromise) {
+                            playPromise.then(() => {
+                                track.classList.add('is-playing');
+                                playIcon.hidden = true;
+                                pauseIcon.hidden = false;
+                                activeTrack = track;
+                            }).catch(() => {
+                                if (scUrl) mountSoundCloud(track, scUrl, title);
+                            });
+                        }
+                    } else {
+                        stopTrack(track);
+                        if (activeTrack === track) activeTrack = null;
+                    }
+                });
+
+                const seek = (ratio) => {
+                    const audio = track._audio;
+                    if (!audio || !audio.duration) return;
+                    audio.currentTime = Math.max(0, Math.min(1, ratio)) * audio.duration;
+                };
+
+                progressBar.addEventListener('click', (e) => {
+                    const rect = progressBar.getBoundingClientRect();
+                    seek((e.clientX - rect.left) / rect.width);
+                });
+
+                progressBar.addEventListener('keydown', (e) => {
+                    const audio = track._audio;
+                    if (!audio || !audio.duration) return;
+                    if (e.key === 'ArrowRight') {
+                        e.preventDefault();
+                        audio.currentTime = Math.min(audio.duration, audio.currentTime + 5);
+                    } else if (e.key === 'ArrowLeft') {
+                        e.preventDefault();
+                        audio.currentTime = Math.max(0, audio.currentTime - 5);
+                    }
+                });
+            });
+
+            // ─── Leseproben-Modal ─────────────────
+            const textModal = document.getElementById('textModal');
+            const modalTitle = document.getElementById('modalTitle');
+            const modalBody = document.getElementById('modalBody');
+            const modalFade = document.getElementById('modalFade');
+            const modalScrollArea = document.getElementById('modalScrollArea');
+            const closeTextModalBtn = document.getElementById('closeTextModalBtn');
+            let lastFocusedEl = null;
+
+            const openTextModal = (filePath, title) => {
+                lastFocusedEl = document.activeElement;
+                modalTitle.textContent = title;
+                modalBody.textContent = 'Lade Text…';
+                modalFade.hidden = true;
+                if (modalScrollArea) modalScrollArea.scrollTop = 0;
+
+                textModal.classList.add('active');
+                document.body.style.overflow = 'hidden';
+                closeTextModalBtn.focus();
+                history.pushState({ modalOpen: 'text' }, '', '');
+
+                fetch(filePath)
+                    .then(response => {
+                        if (!response.ok) throw new Error('Datei nicht gefunden');
+                        return response.text();
+                    })
+                    .then(data => {
+                        const paragraphs = data
+                            .replace(/\r\n/g, '\n')
+                            .split(/\n\s*\n/)
+                            .map(p => p.trim())
+                            .filter(Boolean);
+
+                        const frag = document.createDocumentFragment();
+                        paragraphs.forEach(text => {
+                            const p = document.createElement('p');
+                            p.textContent = text;
+                            frag.appendChild(p);
+                        });
+                        modalBody.innerHTML = '';
+                        modalBody.appendChild(frag);
+                        modalFade.hidden = paragraphs.length < 3;
+                    })
+                    .catch(() => {
+                        modalBody.innerHTML = '';
+                        const p = document.createElement('p');
+                        p.textContent = 'Die Leseprobe konnte gerade nicht geladen werden. Schreib mir gern kurz per E-Mail, dann sende ich dir den Text direkt zu.';
+                        modalBody.appendChild(p);
+                        modalFade.hidden = true;
+                    });
+            };
+
+            const closeTextModal = (fromPopstate = false) => {
+                if (!textModal.classList.contains('active')) return;
+                textModal.classList.remove('active');
+                document.body.style.overflow = '';
+                if (!fromPopstate && history.state && history.state.modalOpen === 'text') {
+                    history.back();
+                }
+                if (lastFocusedEl && typeof lastFocusedEl.focus === 'function') {
+                    lastFocusedEl.focus();
+                }
+            };
+
+            document.querySelectorAll('[data-text-path]').forEach(card => {
+                card.addEventListener('click', () => {
+                    openTextModal(card.dataset.textPath, card.dataset.textTitle);
+                });
+            });
+
+            closeTextModalBtn.addEventListener('click', () => closeTextModal());
+            textModal.addEventListener('click', (e) => {
+                if (e.target === textModal) closeTextModal();
+            });
+
+            // ─── Bilder-Lightbox mit Vor/Zurück ──
+            const imageModal = document.getElementById('imageModal');
+            const modalImg = document.getElementById('modalImage');
+            const modalCaption = document.getElementById('modalCaption');
+            const modalCounter = document.getElementById('modalCounter');
+            const closeImageModalBtn = document.getElementById('closeImageModalBtn');
+            const prevImageBtn = document.getElementById('prevImageBtn');
+            const nextImageBtn = document.getElementById('nextImageBtn');
+            const galleryButtons = Array.from(document.querySelectorAll('.gallery-grid__item'));
+            let currentImageIndex = 0;
+
+            const renderImageAt = (index) => {
+                currentImageIndex = (index + galleryButtons.length) % galleryButtons.length;
+                const img = galleryButtons[currentImageIndex].querySelector('img');
+                modalImg.src = img.src;
+                modalImg.alt = img.alt;
+                modalCaption.textContent = img.alt;
+                modalCounter.textContent = `${currentImageIndex + 1} / ${galleryButtons.length}`;
+            };
+
+            const openImageModal = (index) => {
+                lastFocusedEl = document.activeElement;
+                renderImageAt(index);
+                imageModal.classList.add('active');
+                document.body.style.overflow = 'hidden';
+                closeImageModalBtn.focus();
+                history.pushState({ modalOpen: 'image' }, '', '');
+            };
+
+            const closeImageModal = (fromPopstate = false) => {
+                if (!imageModal.classList.contains('active')) return;
+                imageModal.classList.remove('active');
+                document.body.style.overflow = '';
+                if (!fromPopstate && history.state && history.state.modalOpen === 'image') {
+                    history.back();
+                }
+                if (lastFocusedEl && typeof lastFocusedEl.focus === 'function') {
+                    lastFocusedEl.focus();
+                }
+            };
+
+            galleryButtons.forEach((btn, idx) => {
+                btn.addEventListener('click', () => openImageModal(idx));
+            });
+
+            closeImageModalBtn.addEventListener('click', () => closeImageModal());
+            prevImageBtn.addEventListener('click', () => renderImageAt(currentImageIndex - 1));
+            nextImageBtn.addEventListener('click', () => renderImageAt(currentImageIndex + 1));
+
+            imageModal.addEventListener('click', (e) => {
+                if (e.target === imageModal) closeImageModal();
+            });
+
+            // ─── Globale Tastatursteuerung & Popstate ─
+            document.addEventListener('keydown', (e) => {
+                if (e.key === 'Escape') {
+                    if (navLinks.classList.contains('active')) {
+                        setMenuState(false);
+                        burger.focus();
+                    } else if (textModal.classList.contains('active')) {
+                        closeTextModal();
+                    } else if (imageModal.classList.contains('active')) {
+                        closeImageModal();
+                    }
+                } else if (imageModal.classList.contains('active')) {
+                    if (e.key === 'ArrowRight') {
+                        e.preventDefault();
+                        renderImageAt(currentImageIndex + 1);
+                    } else if (e.key === 'ArrowLeft') {
+                        e.preventDefault();
+                        renderImageAt(currentImageIndex - 1);
+                    }
+                }
+            });
+
+            window.addEventListener('popstate', () => {
+                if (textModal.classList.contains('active')) closeTextModal(true);
+                if (imageModal.classList.contains('active')) closeImageModal(true);
+            });
+
+            // ─── E-Mail kopieren Button ───────────
+            const copyEmailBtn = document.getElementById('copyEmailBtn');
+            if (copyEmailBtn) {
+                const defaultLabel = copyEmailBtn.textContent;
+                copyEmailBtn.addEventListener('click', () => {
+                    const email = copyEmailBtn.dataset.email;
+                    if (navigator.clipboard && navigator.clipboard.writeText) {
+                        navigator.clipboard.writeText(email).then(() => {
+                            copyEmailBtn.textContent = 'Kopiert ✓';
+                            setTimeout(() => {
+                                copyEmailBtn.textContent = defaultLabel;
+                            }, 2200);
+                        }).catch(() => {
+                            window.location.href = `mailto:${email}`;
+                        });
+                    } else {
+                        window.location.href = `mailto:${email}`;
+                    }
+                });
+            }
+        })();
+    </script>
+
+</body>
+</html>
